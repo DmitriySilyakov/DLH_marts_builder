@@ -1,0 +1,40 @@
+[2026-06-28T17:43:44.776+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-28T17:43:44.806+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dbt_layers_building.build_gold scheduled__2026-06-28T16:00:00+00:00 [queued]>
+[2026-06-28T17:43:44.813+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dbt_layers_building.build_gold scheduled__2026-06-28T16:00:00+00:00 [queued]>
+[2026-06-28T17:43:44.813+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 1
+[2026-06-28T17:43:44.824+0000] {taskinstance.py:2327} INFO - Executing <Task(BashOperator): build_gold> on 2026-06-28 16:00:00+00:00
+[2026-06-28T17:43:44.832+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dbt_layers_building', 'build_gold', 'scheduled__2026-06-28T16:00:00+00:00', '--job-id', '103', '--raw', '--subdir', 'DAGS_FOLDER/dbt_layers_builder.py', '--cfg-path', '/tmp/tmpq6oj4l6r']
+[2026-06-28T17:43:44.834+0000] {standard_task_runner.py:91} INFO - Job 103: Subtask build_gold
+[2026-06-28T17:43:44.836+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=25711) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-28T17:43:44.837+0000] {standard_task_runner.py:63} INFO - Started process 25712 to run task
+[2026-06-28T17:43:44.879+0000] {task_command.py:426} INFO - Running <TaskInstance: dbt_layers_building.build_gold scheduled__2026-06-28T16:00:00+00:00 [running]> on host 54b0ae70a7e0
+[2026-06-28T17:43:44.950+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='dbt_layers_building' AIRFLOW_CTX_TASK_ID='build_gold' AIRFLOW_CTX_EXECUTION_DATE='2026-06-28T16:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-28T16:00:00+00:00'
+[2026-06-28T17:43:44.951+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-28T17:43:44.963+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-28T17:43:44.963+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'docker exec dbt bash -c "cd /usr/app/iceberg_layers && dbt run --select tag:gold --profiles-dir /usr/app"']
+[2026-06-28T17:43:44.974+0000] {subprocess.py:86} INFO - Output:
+[2026-06-28T17:43:46.284+0000] {subprocess.py:93} INFO - [0m17:43:46  Running with dbt=1.10.20
+[2026-06-28T17:43:46.310+0000] {subprocess.py:93} INFO - INFO:trino.auth:keyring module not found. OAuth2 token will not be stored in keyring.
+[2026-06-28T17:43:46.311+0000] {subprocess.py:93} INFO - INFO:trino.auth:keyring module not found. OAuth2 token will not be stored in keyring.
+[2026-06-28T17:43:46.505+0000] {subprocess.py:93} INFO - [0m17:43:46  Registered adapter: trino=1.10.2
+[2026-06-28T17:43:46.730+0000] {subprocess.py:93} INFO - [0m17:43:46  Found 4 models, 4 data tests, 1 source, 484 macros
+[2026-06-28T17:43:46.731+0000] {subprocess.py:93} INFO - [0m17:43:46
+[2026-06-28T17:43:46.731+0000] {subprocess.py:93} INFO - [0m17:43:46  Concurrency: 4 threads (target='dev')
+[2026-06-28T17:43:46.731+0000] {subprocess.py:93} INFO - [0m17:43:46
+[2026-06-28T17:43:46.817+0000] {subprocess.py:93} INFO - [0m17:43:46  [[33mWARNING[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.
+[2026-06-28T17:43:46.817+0000] {subprocess.py:93} INFO - You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.
+[2026-06-28T17:43:46.817+0000] {subprocess.py:93} INFO - Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[2026-06-28T17:43:46.992+0000] {subprocess.py:93} INFO - [0m17:43:46  1 of 1 START sql table model default_gold.mart_vending_daily ................... [RUN]
+[2026-06-28T17:43:47.545+0000] {subprocess.py:93} INFO - [0m17:43:47  1 of 1 OK created sql table model default_gold.mart_vending_daily .............. [[32mCREATE TABLE (562 rows)[0m in 0.55s]
+[2026-06-28T17:43:47.549+0000] {subprocess.py:93} INFO - [0m17:43:47
+[2026-06-28T17:43:47.550+0000] {subprocess.py:93} INFO - [0m17:43:47  Finished running 1 table model in 0 hours 0 minutes and 0.82 seconds (0.82s).
+[2026-06-28T17:43:47.575+0000] {subprocess.py:93} INFO - [0m17:43:47
+[2026-06-28T17:43:47.575+0000] {subprocess.py:93} INFO - [0m17:43:47  [32mCompleted successfully[0m
+[2026-06-28T17:43:47.576+0000] {subprocess.py:93} INFO - [0m17:43:47
+[2026-06-28T17:43:47.576+0000] {subprocess.py:93} INFO - [0m17:43:47  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[2026-06-28T17:43:48.617+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-06-28T17:43:48.617+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-28T17:43:48.655+0000] {taskinstance.py:1205} INFO - Marking task as SUCCESS. dag_id=dbt_layers_building, task_id=build_gold, execution_date=20260628T160000, start_date=20260628T174344, end_date=20260628T174348
+[2026-06-28T17:43:48.700+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-28T17:43:48.755+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-28T17:43:48.758+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,1215 @@
+[2026-06-26T16:16:59.627+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:16:59.627+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:16:59.628+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:16:59.628+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:16:59.769+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:17:00.012+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:00.011+0000] {override.py:1829} INFO - Created Permission View: can edit on DAG:generate_vending_messages
+[2026-06-26T16:17:00.029+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:00.029+0000] {override.py:1829} INFO - Created Permission View: can read on DAG:generate_vending_messages
+[2026-06-26T16:17:00.039+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:00.038+0000] {override.py:1829} INFO - Created Permission View: can delete on DAG:generate_vending_messages
+[2026-06-26T16:17:00.039+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:00.039+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:17:00.051+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:00.051+0000] {dag.py:3118} INFO - Creating ORM DAG for generate_vending_messages
+[2026-06-26T16:17:00.051+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:00.051+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:17:00.069+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.447 seconds
+[2026-06-26T16:17:30.223+0000] {processor.py:161} INFO - Started process (PID=175) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:17:30.224+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:17:30.225+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:30.225+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:17:30.321+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:17:30.347+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:30.347+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:17:30.370+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:17:30.369+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:17:30.447+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.234 seconds
+[2026-06-26T16:18:00.628+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:18:00.633+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:18:00.636+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:18:00.635+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:18:00.728+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:18:00.748+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:18:00.747+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:18:00.758+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:18:00.758+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:18:00.825+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.209 seconds
+[2026-06-26T16:18:30.988+0000] {processor.py:161} INFO - Started process (PID=186) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:18:30.989+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:18:30.991+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:18:30.990+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:18:31.069+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:18:31.090+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:18:31.090+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:18:31.097+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:18:31.097+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:18:31.147+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.164 seconds
+[2026-06-26T16:19:01.313+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:19:01.352+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:19:01.356+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:19:01.355+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:19:01.468+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:19:01.488+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:19:01.488+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:19:01.498+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:19:01.498+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:19:01.518+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.219 seconds
+[2026-06-26T16:19:31.695+0000] {processor.py:161} INFO - Started process (PID=196) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:19:31.697+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:19:31.700+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:19:31.699+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:19:31.788+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:19:31.809+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:19:31.809+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:19:31.819+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:19:31.819+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:19:31.835+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.154 seconds
+[2026-06-26T16:20:02.011+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:20:02.012+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:20:02.015+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:20:02.015+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:20:02.106+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:20:02.128+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:20:02.128+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:20:02.137+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:20:02.137+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:20:02.157+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.159 seconds
+[2026-06-26T16:20:55.756+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:20:55.757+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:20:55.759+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:20:55.758+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:20:55.901+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:20:56.112+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:20:56.112+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:20:56.119+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:20:56.119+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:20:56.136+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.385 seconds
+[2026-06-26T16:21:26.293+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:21:26.297+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:21:26.299+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:21:26.299+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:21:26.389+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:21:26.410+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:21:26.410+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:21:26.419+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:21:26.419+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:21:26.433+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.148 seconds
+[2026-06-26T16:21:56.592+0000] {processor.py:161} INFO - Started process (PID=177) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:21:56.593+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:21:56.594+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:21:56.594+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:21:56.679+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:21:56.700+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:21:56.700+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:21:56.716+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:21:56.715+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:21:56.734+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.148 seconds
+[2026-06-26T16:22:26.875+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:22:26.876+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:22:26.878+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:22:26.878+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:22:26.955+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:22:26.977+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:22:26.977+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:22:26.987+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:22:26.987+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:22:26.999+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.131 seconds
+[2026-06-26T16:22:57.147+0000] {processor.py:161} INFO - Started process (PID=187) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:22:57.148+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:22:57.150+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:22:57.149+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:22:57.234+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:22:57.256+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:22:57.256+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:22:57.264+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:22:57.264+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:22:57.274+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.132 seconds
+[2026-06-26T16:23:27.433+0000] {processor.py:161} INFO - Started process (PID=192) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:23:27.445+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:23:27.448+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:23:27.448+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:23:27.531+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:23:27.547+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:23:27.547+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:23:27.554+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:23:27.554+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:23:27.609+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.185 seconds
+[2026-06-26T16:23:57.770+0000] {processor.py:161} INFO - Started process (PID=197) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:23:57.771+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:23:57.773+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:23:57.772+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:23:57.847+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:23:57.863+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:23:57.863+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:23:57.871+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:23:57.871+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:23:57.883+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.119 seconds
+[2026-06-26T16:24:27.935+0000] {processor.py:161} INFO - Started process (PID=205) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:24:27.936+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:24:27.939+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:24:27.938+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:24:28.025+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:24:28.044+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:24:28.043+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:24:28.053+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:24:28.052+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:24:28.110+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.186 seconds
+[2026-06-26T16:24:58.185+0000] {processor.py:161} INFO - Started process (PID=210) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:24:58.188+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:24:58.191+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:24:58.191+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:24:58.283+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:24:58.310+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:24:58.309+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:24:58.327+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:24:58.327+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:24:58.395+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.222 seconds
+[2026-06-26T16:25:28.579+0000] {processor.py:161} INFO - Started process (PID=215) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:25:28.618+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:25:28.621+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:25:28.620+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:25:28.716+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:25:28.735+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:25:28.735+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:25:28.743+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:25:28.743+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:25:28.802+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.235 seconds
+[2026-06-26T16:25:59.001+0000] {processor.py:161} INFO - Started process (PID=220) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:25:59.002+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:25:59.004+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:25:59.004+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:25:59.122+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:25:59.154+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:25:59.154+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:25:59.165+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:25:59.164+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:25:59.223+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.233 seconds
+[2026-06-26T16:26:29.370+0000] {processor.py:161} INFO - Started process (PID=225) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:26:29.408+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:26:29.411+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:26:29.411+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:26:29.496+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:26:29.513+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:26:29.513+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:26:29.520+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:26:29.520+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:26:29.531+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.168 seconds
+[2026-06-26T16:30:19.068+0000] {processor.py:161} INFO - Started process (PID=798) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:30:19.069+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:30:19.069+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:30:19.069+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:30:19.194+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:30:19.478+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:30:19.478+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:30:19.484+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:30:19.484+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:30:19.494+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.429 seconds
+[2026-06-26T16:30:53.327+0000] {processor.py:161} INFO - Started process (PID=167) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:30:53.328+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:30:53.329+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:30:53.328+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:30:53.463+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:30:53.655+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:30:53.654+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:30:53.666+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:30:53.666+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:30:53.679+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.355 seconds
+[2026-06-26T16:31:23.830+0000] {processor.py:161} INFO - Started process (PID=172) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:31:23.868+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:31:23.871+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:31:23.871+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:31:23.957+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:31:23.974+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:31:23.974+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:31:23.981+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:31:23.981+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:31:23.995+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.173 seconds
+[2026-06-26T16:31:54.148+0000] {processor.py:161} INFO - Started process (PID=180) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:31:54.178+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:31:54.181+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:31:54.180+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:31:54.262+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:31:54.278+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:31:54.278+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:31:54.287+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:31:54.286+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:31:54.297+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.156 seconds
+[2026-06-26T16:32:24.445+0000] {processor.py:161} INFO - Started process (PID=185) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:32:24.483+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:32:24.485+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:32:24.484+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:32:24.610+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:32:24.634+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:32:24.633+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:32:24.644+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:32:24.643+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:32:24.662+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.222 seconds
+[2026-06-26T16:32:54.821+0000] {processor.py:161} INFO - Started process (PID=190) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:32:54.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:32:54.824+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:32:54.823+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:32:54.898+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:32:54.918+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:32:54.918+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:32:54.926+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:32:54.926+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:32:54.945+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.131 seconds
+[2026-06-26T16:33:25.104+0000] {processor.py:161} INFO - Started process (PID=195) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:33:25.123+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:33:25.127+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:33:25.126+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:33:25.208+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:33:25.224+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:33:25.224+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:33:25.233+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:33:25.233+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:33:25.247+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.149 seconds
+[2026-06-26T16:33:55.417+0000] {processor.py:161} INFO - Started process (PID=200) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:33:55.418+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:33:55.420+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:33:55.420+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:33:55.500+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:33:55.521+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:33:55.521+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:33:55.528+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:33:55.528+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:33:55.539+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.129 seconds
+[2026-06-26T16:34:25.701+0000] {processor.py:161} INFO - Started process (PID=205) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:34:25.729+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:34:25.732+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:34:25.732+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:34:25.813+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:34:25.836+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:34:25.836+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:34:25.849+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:34:25.848+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:34:25.907+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.212 seconds
+[2026-06-26T16:34:56.039+0000] {processor.py:161} INFO - Started process (PID=210) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:34:56.040+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:34:56.041+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:34:56.041+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:34:56.116+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:34:56.131+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:34:56.131+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:34:56.139+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:34:56.139+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:34:56.149+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.113 seconds
+[2026-06-26T16:35:26.200+0000] {processor.py:161} INFO - Started process (PID=215) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:35:26.210+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:35:26.213+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:35:26.213+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:35:26.293+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:35:26.315+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:35:26.314+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:35:26.325+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:35:26.325+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:35:26.382+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.189 seconds
+[2026-06-26T16:35:56.451+0000] {processor.py:161} INFO - Started process (PID=220) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:35:56.452+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:35:56.454+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:35:56.453+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:35:56.536+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:35:56.552+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:35:56.552+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:35:56.559+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:35:56.559+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:35:56.614+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.170 seconds
+[2026-06-26T16:36:26.673+0000] {processor.py:161} INFO - Started process (PID=225) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:36:26.711+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:36:26.714+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:36:26.714+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:36:26.795+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:36:26.812+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:36:26.812+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:36:26.820+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:36:26.820+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:36:26.875+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.209 seconds
+[2026-06-26T16:36:56.919+0000] {processor.py:161} INFO - Started process (PID=230) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:36:56.920+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:36:56.921+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:36:56.921+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:36:56.997+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:36:57.019+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:36:57.019+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:36:57.031+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:36:57.031+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:36:57.047+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.136 seconds
+[2026-06-26T16:37:27.189+0000] {processor.py:161} INFO - Started process (PID=235) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:37:27.227+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:37:27.231+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:37:27.230+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:37:27.316+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:37:27.332+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:37:27.332+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:37:27.341+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:37:27.341+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:37:27.396+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.213 seconds
+[2026-06-26T16:37:57.548+0000] {processor.py:161} INFO - Started process (PID=240) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:37:57.549+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:37:57.551+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:37:57.551+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:37:57.630+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:37:57.647+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:37:57.646+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:37:57.654+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:37:57.654+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:37:57.665+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.125 seconds
+[2026-06-26T16:38:27.694+0000] {processor.py:161} INFO - Started process (PID=245) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:38:27.732+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:38:27.734+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:38:27.733+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:38:27.814+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:38:27.832+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:38:27.832+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:38:27.839+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:38:27.839+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:38:27.850+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.160 seconds
+[2026-06-26T16:38:57.950+0000] {processor.py:161} INFO - Started process (PID=250) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:38:57.950+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:38:57.951+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:38:57.951+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:38:58.027+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:38:58.044+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:38:58.044+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:38:58.053+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:38:58.053+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:38:58.063+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.119 seconds
+[2026-06-26T16:39:28.142+0000] {processor.py:161} INFO - Started process (PID=255) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:39:28.180+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:39:28.185+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:39:28.184+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:39:28.266+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:39:28.286+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:39:28.285+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:39:28.296+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:39:28.295+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:39:28.307+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.172 seconds
+[2026-06-26T16:39:58.375+0000] {processor.py:161} INFO - Started process (PID=260) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:39:58.375+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:39:58.377+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:39:58.377+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:39:58.451+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:39:58.467+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:39:58.467+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:39:58.475+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:39:58.475+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:39:58.489+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.121 seconds
+[2026-06-26T16:40:28.619+0000] {processor.py:161} INFO - Started process (PID=265) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:40:28.620+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:40:28.622+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:40:28.622+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:40:28.695+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:40:28.715+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:40:28.715+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:40:28.727+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:40:28.727+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:40:28.785+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.172 seconds
+[2026-06-26T16:40:58.965+0000] {processor.py:161} INFO - Started process (PID=270) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:40:58.966+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:40:58.968+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:40:58.968+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:40:59.045+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:40:59.061+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:40:59.061+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:40:59.069+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:40:59.068+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:40:59.079+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.120 seconds
+[2026-06-26T16:41:29.122+0000] {processor.py:161} INFO - Started process (PID=275) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:41:29.160+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:41:29.164+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:41:29.163+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:41:29.245+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:41:29.262+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:41:29.262+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:41:29.269+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:41:29.269+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:41:29.323+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.208 seconds
+[2026-06-26T16:41:59.401+0000] {processor.py:161} INFO - Started process (PID=280) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:41:59.402+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:41:59.404+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:41:59.403+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:41:59.484+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:41:59.505+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:41:59.505+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:41:59.513+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:41:59.512+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:41:59.524+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.129 seconds
+[2026-06-26T16:42:29.650+0000] {processor.py:161} INFO - Started process (PID=285) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:42:29.688+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:42:29.693+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:42:29.692+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:42:29.777+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:42:29.798+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:42:29.798+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:42:29.809+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:42:29.809+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:42:29.826+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.182 seconds
+[2026-06-26T16:42:59.991+0000] {processor.py:161} INFO - Started process (PID=290) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:42:59.991+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:42:59.993+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:42:59.993+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:43:00.073+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:43:00.097+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:43:00.097+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:43:00.109+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:43:00.109+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:43:00.122+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.138 seconds
+[2026-06-26T16:43:30.284+0000] {processor.py:161} INFO - Started process (PID=295) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:43:30.322+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:43:30.326+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:43:30.325+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:43:30.400+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:43:30.417+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:43:30.417+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:43:30.426+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:43:30.426+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:43:30.438+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.162 seconds
+[2026-06-26T16:44:00.599+0000] {processor.py:161} INFO - Started process (PID=300) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:44:00.637+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:44:00.641+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:44:00.640+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:44:00.724+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:44:00.739+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:44:00.739+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:44:00.747+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:44:00.747+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:44:00.802+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.210 seconds
+[2026-06-26T16:44:30.971+0000] {processor.py:161} INFO - Started process (PID=305) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:44:30.973+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:44:30.974+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:44:30.974+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:44:31.048+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:44:31.065+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:44:31.065+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:44:31.072+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:44:31.072+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:44:31.085+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.121 seconds
+[2026-06-26T16:45:01.136+0000] {processor.py:161} INFO - Started process (PID=310) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:45:01.136+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:45:01.138+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:45:01.138+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:45:01.218+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:45:01.235+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:45:01.234+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:45:01.242+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:45:01.242+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:45:01.296+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.169 seconds
+[2026-06-26T16:45:31.396+0000] {processor.py:161} INFO - Started process (PID=315) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:45:31.415+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:45:31.416+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:45:31.416+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:45:31.490+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:45:31.516+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:45:31.516+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:45:31.528+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:45:31.527+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:45:31.539+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.150 seconds
+[2026-06-26T16:46:01.616+0000] {processor.py:161} INFO - Started process (PID=320) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:46:01.616+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:46:01.617+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:46:01.617+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:46:01.692+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:46:01.708+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:46:01.708+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:46:01.715+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:46:01.715+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:46:01.727+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.116 seconds
+[2026-06-26T16:46:31.862+0000] {processor.py:161} INFO - Started process (PID=325) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:46:31.900+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:46:31.904+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:46:31.903+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:46:31.985+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:46:32.005+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:46:32.004+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:46:32.016+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:46:32.015+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:46:32.070+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.217 seconds
+[2026-06-26T16:47:02.242+0000] {processor.py:161} INFO - Started process (PID=330) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:47:02.242+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:47:02.243+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:47:02.243+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:47:02.314+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:47:02.332+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:47:02.332+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:47:02.341+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:47:02.341+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:47:02.352+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.115 seconds
+[2026-06-26T16:47:32.401+0000] {processor.py:161} INFO - Started process (PID=335) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:47:32.402+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:47:32.403+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:47:32.402+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:47:32.478+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:47:32.503+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:47:32.503+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:47:32.515+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:47:32.515+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:47:32.571+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.178 seconds
+[2026-06-26T16:48:02.647+0000] {processor.py:161} INFO - Started process (PID=340) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:48:02.647+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:48:02.649+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:48:02.649+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:48:02.729+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:48:02.745+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:48:02.745+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:48:02.752+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:48:02.752+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:48:02.763+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.124 seconds
+[2026-06-26T16:48:32.882+0000] {processor.py:161} INFO - Started process (PID=345) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:48:32.920+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:48:32.923+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:48:32.923+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:48:33.003+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:48:33.019+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:48:33.019+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:48:33.027+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:48:33.026+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:48:33.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.162 seconds
+[2026-06-26T16:49:03.073+0000] {processor.py:161} INFO - Started process (PID=350) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:49:03.073+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:49:03.074+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:49:03.074+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:49:03.146+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:49:03.163+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:49:03.163+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:49:03.170+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:49:03.170+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:49:03.182+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.116 seconds
+[2026-06-26T16:49:33.347+0000] {processor.py:161} INFO - Started process (PID=355) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:49:33.385+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:49:33.388+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:49:33.387+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:49:33.469+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:49:33.489+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:49:33.489+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:49:33.500+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:49:33.500+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:49:33.512+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.173 seconds
+[2026-06-26T16:50:03.665+0000] {processor.py:161} INFO - Started process (PID=360) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:50:03.665+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:50:03.667+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:50:03.667+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:50:03.747+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:50:03.765+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:50:03.765+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:50:03.773+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:50:03.773+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:50:03.788+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.130 seconds
+[2026-06-26T16:50:33.954+0000] {processor.py:161} INFO - Started process (PID=365) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:50:33.992+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:50:33.996+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:50:33.995+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:50:34.078+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:50:34.095+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:50:34.095+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:50:34.103+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:50:34.103+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:50:34.159+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.211 seconds
+[2026-06-26T16:51:04.339+0000] {processor.py:161} INFO - Started process (PID=370) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:51:04.340+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:51:04.341+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:51:04.341+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:51:04.415+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:51:04.439+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:51:04.439+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:51:04.450+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:51:04.450+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:51:04.461+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.129 seconds
+[2026-06-26T16:51:34.493+0000] {processor.py:161} INFO - Started process (PID=375) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:51:34.520+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:51:34.524+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:51:34.523+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:51:34.604+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:51:34.625+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:51:34.625+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:51:34.636+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:51:34.636+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:51:34.696+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.209 seconds
+[2026-06-26T16:52:04.775+0000] {processor.py:161} INFO - Started process (PID=380) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:52:04.775+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:52:04.777+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:52:04.777+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:52:04.855+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:52:04.870+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:52:04.869+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:52:04.878+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:52:04.877+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:52:04.888+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.120 seconds
+[2026-06-26T16:52:35.015+0000] {processor.py:161} INFO - Started process (PID=385) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:52:35.039+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:52:35.043+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:52:35.042+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:52:35.124+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:52:35.142+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:52:35.142+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:52:35.149+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:52:35.148+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:52:35.204+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.197 seconds
+[2026-06-26T16:53:05.369+0000] {processor.py:161} INFO - Started process (PID=390) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:53:05.370+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:53:05.371+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:53:05.371+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:53:05.454+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:53:05.472+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:53:05.472+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:53:05.479+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:53:05.478+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:53:05.539+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.176 seconds
+[2026-06-26T16:53:35.706+0000] {processor.py:161} INFO - Started process (PID=395) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:53:35.728+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:53:35.732+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:53:35.731+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:53:35.812+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:53:35.831+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:53:35.830+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:53:35.838+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:53:35.838+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:53:35.893+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.192 seconds
+[2026-06-26T16:54:06.068+0000] {processor.py:161} INFO - Started process (PID=400) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:54:06.072+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:54:06.073+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:54:06.073+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:54:06.152+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:54:06.172+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:54:06.172+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:54:06.182+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:54:06.182+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:54:06.235+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.173 seconds
+[2026-06-26T16:54:36.410+0000] {processor.py:161} INFO - Started process (PID=405) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:54:36.417+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:54:36.419+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:54:36.419+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:54:36.497+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:54:36.514+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:54:36.513+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:54:36.521+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:54:36.520+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:54:36.579+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.176 seconds
+[2026-06-26T16:55:06.741+0000] {processor.py:161} INFO - Started process (PID=410) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:55:06.780+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:55:06.783+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:55:06.783+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:55:06.865+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:55:06.883+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:55:06.883+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:55:06.892+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:55:06.892+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:55:06.950+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.216 seconds
+[2026-06-26T16:55:37.125+0000] {processor.py:161} INFO - Started process (PID=415) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:55:37.129+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:55:37.131+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:55:37.131+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:55:37.209+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:55:37.226+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:55:37.225+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:55:37.234+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:55:37.234+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:55:37.291+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.172 seconds
+[2026-06-26T16:56:07.458+0000] {processor.py:161} INFO - Started process (PID=420) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:56:07.459+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:56:07.461+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:56:07.461+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:56:07.539+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:56:07.557+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:56:07.557+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:56:07.564+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:56:07.564+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:56:07.577+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.127 seconds
+[2026-06-26T16:56:37.607+0000] {processor.py:161} INFO - Started process (PID=425) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:56:37.615+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:56:37.617+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:56:37.617+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:56:37.696+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:56:37.712+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:56:37.712+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:56:37.719+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:56:37.719+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:56:37.732+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.131 seconds
+[2026-06-26T16:57:07.883+0000] {processor.py:161} INFO - Started process (PID=430) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:57:07.884+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:57:07.885+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:57:07.885+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:57:07.958+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:57:07.974+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:57:07.974+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:57:07.981+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:57:07.981+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:57:08.040+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.162 seconds
+[2026-06-26T16:57:38.206+0000] {processor.py:161} INFO - Started process (PID=435) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:57:38.207+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:57:38.209+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:57:38.209+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:57:38.289+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:57:38.314+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:57:38.314+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:57:38.327+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:57:38.327+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:57:38.344+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.145 seconds
+[2026-06-26T16:58:08.498+0000] {processor.py:161} INFO - Started process (PID=440) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:58:08.499+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:58:08.500+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:58:08.500+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:58:08.573+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:58:08.595+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:58:08.595+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:58:08.603+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:58:08.603+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:58:08.615+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.121 seconds
+[2026-06-26T16:58:38.661+0000] {processor.py:161} INFO - Started process (PID=445) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:58:38.686+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:58:38.690+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:58:38.689+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:58:38.773+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:58:38.794+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:58:38.794+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:58:38.801+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:58:38.801+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:58:38.856+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.201 seconds
+[2026-06-26T16:59:08.920+0000] {processor.py:161} INFO - Started process (PID=450) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:59:08.920+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:59:08.921+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:59:08.921+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:59:08.993+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:59:09.013+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:59:09.013+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:59:09.023+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:59:09.023+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:59:09.034+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.119 seconds
+[2026-06-26T16:59:39.159+0000] {processor.py:161} INFO - Started process (PID=455) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T16:59:39.172+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T16:59:39.176+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:59:39.175+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:59:39.254+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T16:59:39.269+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:59:39.269+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T16:59:39.276+0000] {logging_mixin.py:188} INFO - [2026-06-26T16:59:39.276+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T16:59:39.288+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.136 seconds
+[2026-06-26T17:00:09.324+0000] {processor.py:161} INFO - Started process (PID=460) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:00:09.324+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:00:09.325+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:00:09.325+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:00:09.399+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:00:09.416+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:00:09.416+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:00:09.424+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:00:09.423+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:00:09.436+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.117 seconds
+[2026-06-26T17:00:39.592+0000] {processor.py:161} INFO - Started process (PID=465) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:00:39.630+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:00:39.634+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:00:39.633+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:00:39.714+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:00:39.731+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:00:39.731+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:00:39.738+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:00:39.738+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:00:39.749+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.165 seconds
+[2026-06-26T17:01:09.914+0000] {processor.py:161} INFO - Started process (PID=470) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:01:09.915+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:01:09.917+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:01:09.916+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:01:09.991+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:01:10.016+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:01:10.016+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:01:10.028+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:01:10.028+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:01:10.049+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.143 seconds
+[2026-06-26T17:01:40.216+0000] {processor.py:161} INFO - Started process (PID=475) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:01:40.242+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:01:40.246+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:01:40.245+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:01:40.326+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:01:40.343+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:01:40.343+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:01:40.350+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:01:40.350+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:01:40.405+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.196 seconds
+[2026-06-26T17:02:10.573+0000] {processor.py:161} INFO - Started process (PID=480) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:02:10.574+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:02:10.575+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:02:10.575+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:02:10.647+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:02:10.663+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:02:10.663+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:02:10.671+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:02:10.670+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:02:10.681+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.114 seconds
+[2026-06-26T17:02:40.733+0000] {processor.py:161} INFO - Started process (PID=485) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:02:40.761+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:02:40.765+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:02:40.764+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:02:40.844+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:02:40.860+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:02:40.860+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:02:40.867+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:02:40.867+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:02:40.927+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.200 seconds
+[2026-06-26T17:03:11.005+0000] {processor.py:161} INFO - Started process (PID=490) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:03:11.005+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:03:11.007+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:03:11.007+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:03:11.085+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:03:11.101+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:03:11.101+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:03:11.109+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:03:11.109+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:03:11.165+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.167 seconds
+[2026-06-26T17:03:41.227+0000] {processor.py:161} INFO - Started process (PID=495) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:03:41.247+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:03:41.250+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:03:41.249+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:03:41.329+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:03:41.350+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:03:41.350+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:03:41.362+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:03:41.362+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:03:41.374+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.152 seconds
+[2026-06-26T17:04:11.473+0000] {processor.py:161} INFO - Started process (PID=500) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:04:11.474+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:04:11.476+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:04:11.475+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:04:11.549+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:04:11.565+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:04:11.565+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:04:11.573+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:04:11.573+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:04:11.625+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.159 seconds
+[2026-06-26T17:04:41.669+0000] {processor.py:161} INFO - Started process (PID=505) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:04:41.706+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:04:41.707+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:04:41.707+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:04:41.784+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:04:41.800+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:04:41.800+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:04:41.808+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:04:41.807+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:04:41.820+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.155 seconds
+[2026-06-26T17:05:11.941+0000] {processor.py:161} INFO - Started process (PID=510) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:05:11.941+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:05:11.942+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:05:11.942+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:05:12.023+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:05:12.038+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:05:12.038+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:05:12.046+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:05:12.045+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:05:12.057+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.122 seconds
+[2026-06-26T17:05:42.113+0000] {processor.py:161} INFO - Started process (PID=515) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:05:42.115+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:05:42.117+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:05:42.116+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:05:42.190+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:05:42.206+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:05:42.206+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:05:42.215+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:05:42.215+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:05:42.276+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.169 seconds
+[2026-06-26T17:06:12.354+0000] {processor.py:161} INFO - Started process (PID=520) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:06:12.355+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:06:12.356+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:06:12.356+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:06:12.431+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:06:12.447+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:06:12.447+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:06:12.455+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:06:12.455+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:06:12.466+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.118 seconds
+[2026-06-26T17:06:42.588+0000] {processor.py:161} INFO - Started process (PID=525) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:06:42.592+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:06:42.595+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:06:42.595+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:06:42.693+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:06:42.713+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:06:42.713+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:06:42.721+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:06:42.721+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:06:42.781+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.206 seconds
+[2026-06-26T17:07:12.975+0000] {processor.py:161} INFO - Started process (PID=530) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:07:12.976+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:07:12.978+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:07:12.977+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:07:13.055+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:07:13.076+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:07:13.076+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:07:13.083+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:07:13.083+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:07:13.095+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.131 seconds
+[2026-06-26T17:07:43.266+0000] {processor.py:161} INFO - Started process (PID=535) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:07:43.305+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:07:43.310+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:07:43.309+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:07:43.394+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:07:43.412+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:07:43.412+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:07:43.420+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:07:43.420+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:07:43.479+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.226 seconds
+[2026-06-26T17:08:13.655+0000] {processor.py:161} INFO - Started process (PID=540) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:08:13.655+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:08:13.657+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:08:13.657+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:08:13.731+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:08:13.747+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:08:13.747+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:08:13.755+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:08:13.755+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:08:13.766+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.118 seconds
+[2026-06-26T17:08:43.796+0000] {processor.py:161} INFO - Started process (PID=545) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:08:43.797+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:08:43.799+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:08:43.798+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:08:43.882+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:08:43.898+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:08:43.898+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:08:43.905+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:08:43.905+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:08:43.968+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.179 seconds
+[2026-06-26T17:09:14.068+0000] {processor.py:161} INFO - Started process (PID=550) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:09:14.069+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:09:14.071+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:09:14.070+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:09:14.145+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:09:14.160+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:09:14.160+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:09:14.169+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:09:14.169+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:09:14.179+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.119 seconds
+[2026-06-26T17:28:50.608+0000] {processor.py:161} INFO - Started process (PID=825) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:28:50.610+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:28:50.614+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:28:50.611+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:28:50.808+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:28:51.130+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:28:51.130+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:28:51.135+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:28:51.135+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:28:51.148+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.586 seconds
+[2026-06-26T17:29:26.035+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:29:26.035+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:29:26.036+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:29:26.036+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:29:26.193+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:29:26.429+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:29:26.428+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:29:26.435+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:29:26.435+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:29:26.450+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.418 seconds
+[2026-06-26T17:29:57.271+0000] {processor.py:161} INFO - Started process (PID=183) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:29:57.272+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:29:57.273+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:29:57.273+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:29:57.357+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:29:57.374+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:29:57.374+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:29:57.382+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:29:57.382+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:29:57.395+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.128 seconds
+[2026-06-26T17:30:27.549+0000] {processor.py:161} INFO - Started process (PID=193) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:30:27.587+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:30:27.590+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:30:27.590+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:30:27.673+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:30:27.688+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:30:27.688+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:30:27.696+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:30:27.696+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:30:27.753+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.211 seconds
+[2026-06-26T17:30:57.825+0000] {processor.py:161} INFO - Started process (PID=203) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:30:57.863+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:30:57.867+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:30:57.866+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:30:57.948+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:30:57.970+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:30:57.970+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:30:57.982+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:30:57.982+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:30:57.994+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.176 seconds
+[2026-06-26T17:31:28.147+0000] {processor.py:161} INFO - Started process (PID=213) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:31:28.148+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:31:28.150+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:31:28.149+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:31:28.228+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:31:28.243+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:31:28.243+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:31:28.251+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:31:28.251+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:31:28.261+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.123 seconds
+[2026-06-26T17:31:58.426+0000] {processor.py:161} INFO - Started process (PID=223) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:31:58.439+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:31:58.442+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:31:58.442+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:31:58.525+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:31:58.541+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:31:58.541+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:31:58.549+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:31:58.548+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:31:58.605+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.187 seconds
+[2026-06-26T17:32:28.691+0000] {processor.py:161} INFO - Started process (PID=233) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:32:28.691+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:32:28.693+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:32:28.693+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:32:28.770+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:32:28.786+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:32:28.786+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:32:28.794+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:32:28.794+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:32:28.806+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.122 seconds
+[2026-06-26T17:32:58.954+0000] {processor.py:161} INFO - Started process (PID=243) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:32:58.956+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:32:58.958+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:32:58.957+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:32:59.033+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:32:59.049+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:32:59.049+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:32:59.057+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:32:59.057+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:32:59.070+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.122 seconds
+[2026-06-26T17:33:29.120+0000] {processor.py:161} INFO - Started process (PID=253) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:33:29.120+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:33:29.122+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:33:29.122+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:33:29.205+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:33:29.223+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:33:29.223+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:33:29.231+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:33:29.230+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:33:29.241+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.130 seconds
+[2026-06-26T17:33:59.388+0000] {processor.py:161} INFO - Started process (PID=263) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:33:59.426+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:33:59.430+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:33:59.429+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:33:59.523+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:33:59.539+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:33:59.539+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:33:59.546+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:33:59.546+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:33:59.558+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.177 seconds
+[2026-06-26T17:34:29.703+0000] {processor.py:161} INFO - Started process (PID=273) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:34:29.704+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:34:29.706+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:34:29.705+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:34:29.785+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:34:29.801+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:34:29.801+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:34:29.809+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:34:29.809+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:34:29.820+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.124 seconds
+[2026-06-26T17:34:59.891+0000] {processor.py:161} INFO - Started process (PID=283) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:34:59.892+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:34:59.894+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:34:59.893+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:34:59.978+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:34:59.996+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:34:59.995+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:35:00.004+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:35:00.004+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:35:00.018+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.133 seconds
+[2026-06-26T17:35:30.185+0000] {processor.py:161} INFO - Started process (PID=293) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:35:30.186+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:35:30.187+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:35:30.187+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:35:30.262+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:35:30.281+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:35:30.281+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:35:30.290+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:35:30.290+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:35:30.302+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.124 seconds
+[2026-06-26T17:36:00.451+0000] {processor.py:161} INFO - Started process (PID=303) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:36:00.489+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:36:00.493+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:36:00.492+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:36:00.575+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:36:00.595+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:36:00.594+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:36:00.604+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:36:00.604+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:36:00.662+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.217 seconds
+[2026-06-26T17:36:30.744+0000] {processor.py:161} INFO - Started process (PID=313) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:36:30.745+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:36:30.746+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:36:30.746+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:36:30.822+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:36:30.840+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:36:30.840+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:36:30.849+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:36:30.849+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:36:30.860+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.122 seconds
+[2026-06-26T17:37:01.022+0000] {processor.py:161} INFO - Started process (PID=323) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:37:01.024+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:37:01.026+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:37:01.026+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:37:01.104+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:37:01.122+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:37:01.122+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:37:01.131+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:37:01.131+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:37:01.187+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.172 seconds
+[2026-06-26T17:37:31.304+0000] {processor.py:161} INFO - Started process (PID=333) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:37:31.306+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:37:31.308+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:37:31.308+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:37:31.387+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:37:31.403+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:37:31.403+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:37:31.412+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:37:31.412+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:37:31.430+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.135 seconds
+[2026-06-26T17:38:01.601+0000] {processor.py:161} INFO - Started process (PID=343) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:38:01.603+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:38:01.606+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:38:01.605+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:38:01.684+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:38:01.701+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:38:01.701+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:38:01.710+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:38:01.709+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:38:01.768+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.174 seconds
+[2026-06-26T17:38:31.860+0000] {processor.py:161} INFO - Started process (PID=353) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:38:31.860+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:38:31.862+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:38:31.862+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:38:31.941+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:38:31.956+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:38:31.956+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:38:31.964+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:38:31.964+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:38:31.981+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.128 seconds
+[2026-06-26T17:39:02.017+0000] {processor.py:161} INFO - Started process (PID=363) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:39:02.056+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:39:02.060+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:39:02.059+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:39:02.145+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:39:02.165+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:39:02.165+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:39:02.175+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:39:02.174+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:39:02.232+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.220 seconds
+[2026-06-26T17:40:08.747+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:40:08.748+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:40:08.749+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:40:08.749+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:40:08.871+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:40:09.028+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:40:09.028+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:40:09.034+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:40:09.034+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:40:09.050+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.306 seconds
+[2026-06-26T17:40:39.210+0000] {processor.py:161} INFO - Started process (PID=318) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:40:39.218+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:40:39.221+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:40:39.221+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:40:39.314+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:40:39.333+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:40:39.332+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:40:39.346+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:40:39.345+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:40:39.369+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.165 seconds
+[2026-06-26T17:41:09.489+0000] {processor.py:161} INFO - Started process (PID=331) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:41:09.521+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:41:09.522+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:41:09.522+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:41:09.601+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:41:09.623+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:41:09.622+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:41:09.632+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:41:09.632+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:41:09.643+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.158 seconds
+[2026-06-26T17:41:39.797+0000] {processor.py:161} INFO - Started process (PID=341) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:41:39.798+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:41:39.799+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:41:39.799+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:41:39.880+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:41:39.896+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:41:39.895+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:41:39.903+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:41:39.903+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:41:39.916+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.123 seconds
+[2026-06-26T17:42:10.060+0000] {processor.py:161} INFO - Started process (PID=351) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:42:10.060+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:42:10.062+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:42:10.062+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:42:10.140+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:42:10.157+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:42:10.157+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:42:10.165+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:42:10.164+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:42:10.175+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.120 seconds
+[2026-06-26T17:42:40.329+0000] {processor.py:161} INFO - Started process (PID=361) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:42:40.330+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:42:40.332+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:42:40.331+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:42:40.418+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:42:40.438+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:42:40.437+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:42:40.446+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:42:40.446+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:42:40.462+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.139 seconds
+[2026-06-26T17:43:10.616+0000] {processor.py:161} INFO - Started process (PID=371) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:43:10.617+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:43:10.619+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:43:10.618+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:43:10.695+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:43:10.713+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:43:10.712+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:43:10.721+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:43:10.721+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:43:10.736+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.127 seconds
+[2026-06-26T17:43:40.851+0000] {processor.py:161} INFO - Started process (PID=381) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:43:40.852+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:43:40.853+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:43:40.853+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:43:40.928+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:43:40.951+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:43:40.951+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:43:40.965+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:43:40.965+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:43:40.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.146 seconds
+[2026-06-26T17:44:11.103+0000] {processor.py:161} INFO - Started process (PID=391) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:44:11.134+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:44:11.138+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:44:11.137+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:44:11.221+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:44:11.238+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:44:11.238+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:44:11.246+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:44:11.246+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:44:11.257+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.161 seconds
+[2026-06-26T17:44:41.419+0000] {processor.py:161} INFO - Started process (PID=401) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:44:41.451+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:44:41.454+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:44:41.453+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:44:41.536+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:44:41.560+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:44:41.560+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:44:41.568+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:44:41.568+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:44:41.579+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.164 seconds
+[2026-06-26T17:45:11.748+0000] {processor.py:161} INFO - Started process (PID=411) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:45:11.748+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:45:11.749+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:45:11.749+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:45:11.823+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:45:11.840+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:45:11.840+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:45:11.848+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:45:11.848+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:45:11.859+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.115 seconds
+[2026-06-26T17:45:42.014+0000] {processor.py:161} INFO - Started process (PID=421) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:45:42.047+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:45:42.051+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:45:42.050+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:45:42.134+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:45:42.149+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:45:42.149+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:45:42.157+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:45:42.157+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:45:42.168+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.158 seconds
+[2026-06-26T17:46:12.345+0000] {processor.py:161} INFO - Started process (PID=431) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:46:12.346+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:46:12.348+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:46:12.347+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:46:12.480+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:46:12.507+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:46:12.506+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:46:12.517+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:46:12.517+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:46:12.533+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.195 seconds
+[2026-06-26T17:46:42.655+0000] {processor.py:161} INFO - Started process (PID=441) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:46:42.683+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:46:42.684+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:46:42.684+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:46:42.760+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:46:42.777+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:46:42.777+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:46:42.785+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:46:42.785+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:46:42.795+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.145 seconds
+[2026-06-26T17:47:12.953+0000] {processor.py:161} INFO - Started process (PID=451) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:47:12.954+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:47:12.956+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:47:12.955+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:47:13.034+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:47:13.051+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:47:13.051+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:47:13.060+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:47:13.060+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:47:13.073+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.128 seconds
+[2026-06-26T17:47:43.220+0000] {processor.py:161} INFO - Started process (PID=461) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:47:43.221+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:47:43.222+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:47:43.222+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:47:43.296+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:47:43.318+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:47:43.318+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:47:43.334+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:47:43.333+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:47:43.349+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.134 seconds
+[2026-06-26T17:48:13.483+0000] {processor.py:161} INFO - Started process (PID=471) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:48:13.483+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:48:13.484+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:48:13.484+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:48:13.559+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:48:13.580+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:48:13.580+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:48:13.588+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:48:13.588+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:48:13.601+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.124 seconds
+[2026-06-26T17:48:43.760+0000] {processor.py:161} INFO - Started process (PID=481) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:48:43.774+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:48:43.778+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:48:43.777+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:48:43.867+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:48:43.886+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:48:43.885+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:48:43.894+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:48:43.894+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:48:43.910+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.160 seconds
+[2026-06-26T17:49:14.054+0000] {processor.py:161} INFO - Started process (PID=491) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:49:14.054+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:49:14.055+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:49:14.055+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:49:14.132+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:49:14.150+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:49:14.150+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:49:14.160+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:49:14.160+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:49:14.171+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.121 seconds
+[2026-06-26T17:49:44.320+0000] {processor.py:161} INFO - Started process (PID=501) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:49:44.355+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:49:44.357+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:49:44.357+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:49:44.440+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:49:44.459+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:49:44.459+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:49:44.468+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:49:44.467+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:49:44.479+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.163 seconds
+[2026-06-26T17:50:14.656+0000] {processor.py:161} INFO - Started process (PID=511) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:50:14.657+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:50:14.659+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:50:14.658+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:50:14.749+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:50:14.766+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:50:14.766+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:50:14.774+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:50:14.774+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:50:14.786+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.136 seconds
+[2026-06-26T17:50:44.935+0000] {processor.py:161} INFO - Started process (PID=521) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:50:44.942+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:50:44.944+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:50:44.944+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:50:45.023+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:50:45.045+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:50:45.045+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:50:45.055+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:50:45.055+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:50:45.067+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.137 seconds
+[2026-06-26T17:51:15.228+0000] {processor.py:161} INFO - Started process (PID=531) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:51:15.228+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:51:15.230+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:51:15.229+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:51:15.308+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:51:15.329+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:51:15.328+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:51:15.339+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:51:15.339+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:51:15.351+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.132 seconds
+[2026-06-26T17:51:45.493+0000] {processor.py:161} INFO - Started process (PID=541) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:51:45.493+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:51:45.494+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:51:45.494+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:51:45.569+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:51:45.588+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:51:45.587+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:51:45.595+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:51:45.595+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:51:45.605+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.117 seconds
+[2026-06-26T17:52:15.763+0000] {processor.py:161} INFO - Started process (PID=551) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:52:15.763+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:52:15.764+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:52:15.764+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:52:15.840+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:52:15.859+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:52:15.859+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:52:15.867+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:52:15.867+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:52:15.878+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.119 seconds
+[2026-06-26T17:52:46.033+0000] {processor.py:161} INFO - Started process (PID=561) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:52:46.034+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:52:46.035+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:52:46.034+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:52:46.111+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:52:46.132+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:52:46.132+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:52:46.139+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:52:46.139+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:52:46.149+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.122 seconds
+[2026-06-26T17:53:16.301+0000] {processor.py:161} INFO - Started process (PID=571) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:53:16.302+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:53:16.303+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:53:16.303+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:53:16.378+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:53:16.396+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:53:16.396+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:53:16.403+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:53:16.403+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:53:16.414+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.119 seconds
+[2026-06-26T17:53:46.553+0000] {processor.py:161} INFO - Started process (PID=581) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:53:46.586+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:53:46.590+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:53:46.589+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:53:46.672+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:53:46.692+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:53:46.692+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:53:46.703+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:53:46.702+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:53:46.714+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.165 seconds
+[2026-06-26T17:54:16.854+0000] {processor.py:161} INFO - Started process (PID=591) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:54:16.855+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:54:16.856+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:54:16.856+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:54:16.929+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:54:16.946+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:54:16.946+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:54:16.954+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:54:16.954+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:54:16.964+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.115 seconds
+[2026-06-26T17:54:47.106+0000] {processor.py:161} INFO - Started process (PID=601) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:54:47.139+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:54:47.140+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:54:47.140+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:54:47.217+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:54:47.234+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:54:47.233+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:54:47.241+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:54:47.241+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:54:47.253+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.152 seconds
+[2026-06-26T17:55:17.427+0000] {processor.py:161} INFO - Started process (PID=653) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:55:17.427+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:55:17.428+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:55:17.428+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:55:17.504+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:55:17.521+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:55:17.521+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:55:17.529+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:55:17.529+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:55:17.544+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.120 seconds
+[2026-06-26T17:55:47.686+0000] {processor.py:161} INFO - Started process (PID=663) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:55:47.713+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:55:47.716+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:55:47.715+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:55:47.797+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:55:47.816+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:55:47.816+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:55:47.825+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:55:47.825+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:55:47.837+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.157 seconds
+[2026-06-26T17:56:17.977+0000] {processor.py:161} INFO - Started process (PID=673) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:56:17.978+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:56:17.979+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:56:17.979+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:56:18.059+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:56:18.081+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:56:18.081+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:56:18.088+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:56:18.088+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:56:18.099+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.128 seconds
+[2026-06-26T17:56:48.224+0000] {processor.py:161} INFO - Started process (PID=683) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:56:48.257+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:56:48.261+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:56:48.260+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:56:48.351+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:56:48.375+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:56:48.374+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:56:48.384+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:56:48.383+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:56:48.399+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.179 seconds
+[2026-06-26T17:57:38.964+0000] {processor.py:161} INFO - Started process (PID=170) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:57:38.966+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:57:38.968+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:57:38.968+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:57:39.113+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:57:39.267+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:57:39.266+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:57:39.273+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:57:39.272+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:57:39.284+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.329 seconds
+[2026-06-26T17:58:09.445+0000] {processor.py:161} INFO - Started process (PID=184) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:58:09.446+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:58:09.447+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:58:09.447+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:58:09.540+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:58:09.562+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:58:09.562+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:58:09.572+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:58:09.572+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:58:09.592+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.153 seconds
+[2026-06-26T17:58:39.714+0000] {processor.py:161} INFO - Started process (PID=367) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:58:39.714+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:58:39.716+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:58:39.715+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:58:39.801+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:58:39.818+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:58:39.818+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:58:39.827+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:58:39.827+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:58:39.840+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.132 seconds
+[2026-06-26T17:59:10.005+0000] {processor.py:161} INFO - Started process (PID=377) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:59:10.034+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:59:10.035+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:59:10.035+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:59:10.113+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:59:10.135+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:59:10.135+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:59:10.144+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:59:10.143+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:59:10.159+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.158 seconds
+[2026-06-26T17:59:40.286+0000] {processor.py:161} INFO - Started process (PID=387) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T17:59:40.287+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T17:59:40.288+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:59:40.288+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:59:40.364+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T17:59:40.392+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:59:40.392+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T17:59:40.402+0000] {logging_mixin.py:188} INFO - [2026-06-26T17:59:40.402+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T17:59:40.416+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.138 seconds
+[2026-06-26T18:00:10.563+0000] {processor.py:161} INFO - Started process (PID=460) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:00:10.588+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:00:10.590+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:00:10.589+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:00:10.679+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:00:10.700+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:00:10.700+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:00:10.708+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:00:10.707+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:00:10.720+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.163 seconds
+[2026-06-26T18:00:40.826+0000] {processor.py:161} INFO - Started process (PID=583) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:00:40.834+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:00:40.837+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:00:40.836+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:00:40.916+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:00:40.934+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:00:40.933+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:00:40.942+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:00:40.942+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:00:40.953+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.134 seconds
+[2026-06-26T18:01:11.108+0000] {processor.py:161} INFO - Started process (PID=593) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:01:11.109+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:01:11.109+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:01:11.109+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:01:11.182+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:01:11.206+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:01:11.206+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:01:11.216+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:01:11.216+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:01:11.228+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.124 seconds
+[2026-06-26T18:01:41.298+0000] {processor.py:161} INFO - Started process (PID=603) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:01:41.310+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:01:41.311+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:01:41.311+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:01:41.401+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:01:41.425+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:01:41.424+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:01:41.434+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:01:41.434+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:01:41.449+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.162 seconds
+[2026-06-26T18:02:11.599+0000] {processor.py:161} INFO - Started process (PID=613) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:02:11.600+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:02:11.603+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:02:11.603+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:02:11.717+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:02:11.748+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:02:11.748+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:02:11.763+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:02:11.762+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:02:11.799+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.206 seconds
+[2026-06-26T18:02:41.949+0000] {processor.py:161} INFO - Started process (PID=623) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:02:41.950+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:02:41.951+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:02:41.951+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:02:42.032+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:02:42.050+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:02:42.050+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:02:42.058+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:02:42.058+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:02:42.070+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.125 seconds
+[2026-06-26T18:03:12.219+0000] {processor.py:161} INFO - Started process (PID=633) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:03:12.243+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:03:12.245+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:03:12.245+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:03:12.345+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:03:12.370+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:03:12.370+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:03:12.381+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:03:12.381+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:03:12.400+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.186 seconds
+[2026-06-26T18:03:42.504+0000] {processor.py:161} INFO - Started process (PID=643) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:03:42.504+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:03:42.505+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:03:42.505+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:03:42.594+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:03:42.672+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:03:42.672+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:03:42.679+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:03:42.679+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:03:42.705+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.206 seconds
+[2026-06-26T18:07:47.965+0000] {processor.py:161} INFO - Started process (PID=1136) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:07:47.966+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:07:47.966+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:07:47.966+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:07:48.177+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:07:48.231+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:07:48.231+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:07:48.236+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:07:48.236+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:07:48.246+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.285 seconds
+[2026-06-26T18:08:23.868+0000] {processor.py:161} INFO - Started process (PID=169) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:08:23.869+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:08:23.873+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:08:23.872+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:08:24.070+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:08:24.232+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:08:24.232+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:08:24.241+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:08:24.241+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:08:24.258+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.401 seconds
+[2026-06-26T18:08:54.419+0000] {processor.py:161} INFO - Started process (PID=183) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:08:54.454+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:08:54.457+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:08:54.456+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:08:54.568+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:08:54.587+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:08:54.586+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:08:54.595+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:08:54.595+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:08:54.610+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.199 seconds
+[2026-06-26T18:09:24.770+0000] {processor.py:161} INFO - Started process (PID=568) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:09:24.772+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:09:24.773+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:09:24.773+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:09:24.889+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:09:24.924+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:09:24.924+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:09:24.942+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:09:24.941+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:09:24.976+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.216 seconds
+[2026-06-26T18:09:55.105+0000] {processor.py:161} INFO - Started process (PID=1468) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:09:55.106+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:09:55.107+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:09:55.107+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:09:55.182+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:09:55.198+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:09:55.198+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:09:55.206+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:09:55.206+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:09:55.216+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.117 seconds
+[2026-06-26T18:10:25.364+0000] {processor.py:161} INFO - Started process (PID=2373) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:10:25.394+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:10:25.398+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:10:25.397+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:10:25.481+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:10:25.501+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:10:25.500+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:10:25.510+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:10:25.510+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:10:25.525+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.167 seconds
+[2026-06-26T18:10:55.645+0000] {processor.py:161} INFO - Started process (PID=3280) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:10:55.677+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:10:55.680+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:10:55.680+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:10:55.777+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:10:55.795+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:10:55.795+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:10:55.803+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:10:55.803+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:10:55.822+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.183 seconds
+[2026-06-26T18:11:25.939+0000] {processor.py:161} INFO - Started process (PID=4120) to work on /opt/airflow/dags/data_generator.py
+[2026-06-26T18:11:25.940+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/data_generator.py for tasks to queue
+[2026-06-26T18:11:25.944+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:11:25.943+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:11:26.072+0000] {processor.py:840} INFO - DAG(s) 'generate_vending_messages' retrieved from /opt/airflow/dags/data_generator.py
+[2026-06-26T18:11:26.092+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:11:26.092+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-26T18:11:26.101+0000] {logging_mixin.py:188} INFO - [2026-06-26T18:11:26.100+0000] {dag.py:3954} INFO - Setting next_dagrun for generate_vending_messages to None, run_after=None
+[2026-06-26T18:11:26.112+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/data_generator.py took 0.179 seconds

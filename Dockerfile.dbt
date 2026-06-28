@@ -1,0 +1,8 @@
+FROM ghcr.io/dbt-labs/dbt-core:1.10.20
+
+RUN pip install --no-cache-dir dbt-trino==1.10.2
+
+WORKDIR /usr/app
+
+ENTRYPOINT []
+CMD ["sleep", "infinity"]

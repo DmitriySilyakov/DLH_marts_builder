@@ -1,0 +1,47 @@
+[2026-06-27T15:45:08.519+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-27T15:45:08.547+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: send_data.send_data manual__2026-06-27T15:45:07.869916+00:00 [queued]>
+[2026-06-27T15:45:08.554+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: send_data.send_data manual__2026-06-27T15:45:07.869916+00:00 [queued]>
+[2026-06-27T15:45:08.554+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 1
+[2026-06-27T15:45:08.569+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): send_data> on 2026-06-27 15:45:07.869916+00:00
+[2026-06-27T15:45:08.577+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'send_data', 'send_data', 'manual__2026-06-27T15:45:07.869916+00:00', '--job-id', '27', '--raw', '--subdir', 'DAGS_FOLDER/kafka_to_minio.py', '--cfg-path', '/tmp/tmpup0rcsm_']
+[2026-06-27T15:45:08.579+0000] {standard_task_runner.py:91} INFO - Job 27: Subtask send_data
+[2026-06-27T15:45:08.579+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=5277) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-27T15:45:08.580+0000] {standard_task_runner.py:63} INFO - Started process 5278 to run task
+[2026-06-27T15:45:08.661+0000] {task_command.py:426} INFO - Running <TaskInstance: send_data.send_data manual__2026-06-27T15:45:07.869916+00:00 [running]> on host 2148093ff8ce
+[2026-06-27T15:45:08.827+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='send_data' AIRFLOW_CTX_TASK_ID='send_data' AIRFLOW_CTX_EXECUTION_DATE='2026-06-27T15:45:07.869916+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-27T15:45:07.869916+00:00'
+[2026-06-27T15:45:08.828+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-27T15:45:18.102+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-27T15:45:18.103+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/kafka_to_minio.py", line 29, in conn_and_write
+    return query_minio.awaitTermination()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/streaming/query.py", line 221, in awaitTermination
+    return self._jsq.awaitTermination()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/py4j/java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/errors/exceptions/captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.StreamingQueryException: [STREAM_FAILED] Query [id = d6d6e1b3-ab32-4567-8e23-2995ab39147b, runId = e1fbb872-20f4-4c23-b637-eb4258f2040b] terminated with exception: [BATCH_METADATA_NOT_FOUND] Unable to find batch s3a://warehouse/raw/vending_events/_spark_metadata/89.compact.
+[2026-06-27T15:45:18.119+0000] {taskinstance.py:1205} INFO - Marking task as FAILED. dag_id=send_data, task_id=send_data, execution_date=20260627T154507, start_date=20260627T154508, end_date=20260627T154518
+[2026-06-27T15:45:18.129+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 27 for task send_data ([STREAM_FAILED] Query [id = d6d6e1b3-ab32-4567-8e23-2995ab39147b, runId = e1fbb872-20f4-4c23-b637-eb4258f2040b] terminated with exception: [BATCH_METADATA_NOT_FOUND] Unable to find batch s3a://warehouse/raw/vending_events/_spark_metadata/89.compact.; 5278)
+[2026-06-27T15:45:18.178+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-06-27T15:45:18.192+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-27T15:45:18.195+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

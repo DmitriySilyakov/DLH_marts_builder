@@ -1,0 +1,62 @@
+[2026-06-28T16:24:45.220+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-28T16:24:45.243+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dbt_layers_building.build_silver manual__2026-06-28T16:24:44.473558+00:00 [queued]>
+[2026-06-28T16:24:45.249+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dbt_layers_building.build_silver manual__2026-06-28T16:24:44.473558+00:00 [queued]>
+[2026-06-28T16:24:45.250+0000] {taskinstance.py:2303} INFO - Starting attempt 1 of 1
+[2026-06-28T16:24:45.258+0000] {taskinstance.py:2327} INFO - Executing <Task(BashOperator): build_silver> on 2026-06-28 16:24:44.473558+00:00
+[2026-06-28T16:24:45.265+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'dbt_layers_building', 'build_silver', 'manual__2026-06-28T16:24:44.473558+00:00', '--job-id', '65', '--raw', '--subdir', 'DAGS_FOLDER/dbt_layers_builder.py', '--cfg-path', '/tmp/tmpt_f_3k6i']
+[2026-06-28T16:24:45.267+0000] {standard_task_runner.py:91} INFO - Job 65: Subtask build_silver
+[2026-06-28T16:24:45.269+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=1452) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-28T16:24:45.270+0000] {standard_task_runner.py:63} INFO - Started process 1453 to run task
+[2026-06-28T16:24:45.331+0000] {task_command.py:426} INFO - Running <TaskInstance: dbt_layers_building.build_silver manual__2026-06-28T16:24:44.473558+00:00 [running]> on host 7c1ea779497c
+[2026-06-28T16:24:45.445+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='dbt_layers_building' AIRFLOW_CTX_TASK_ID='build_silver' AIRFLOW_CTX_EXECUTION_DATE='2026-06-28T16:24:44.473558+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-28T16:24:44.473558+00:00'
+[2026-06-28T16:24:45.446+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-28T16:24:45.461+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-06-28T16:24:45.462+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'docker exec dbt bash -c "cd /usr/app/iceberg_layers && dbt run --select tag:silver --profiles-dir /usr/app"']
+[2026-06-28T16:24:45.473+0000] {subprocess.py:86} INFO - Output:
+[2026-06-28T16:24:46.894+0000] {subprocess.py:93} INFO - [0m16:24:46  Running with dbt=1.10.20
+[2026-06-28T16:24:46.935+0000] {subprocess.py:93} INFO - INFO:trino.auth:keyring module not found. OAuth2 token will not be stored in keyring.
+[2026-06-28T16:24:46.937+0000] {subprocess.py:93} INFO - INFO:trino.auth:keyring module not found. OAuth2 token will not be stored in keyring.
+[2026-06-28T16:24:47.140+0000] {subprocess.py:93} INFO - [0m16:24:47  Registered adapter: trino=1.10.2
+[2026-06-28T16:24:47.368+0000] {subprocess.py:93} INFO - [0m16:24:47  Found 4 models, 4 data tests, 1 source, 484 macros
+[2026-06-28T16:24:47.369+0000] {subprocess.py:93} INFO - [0m16:24:47
+[2026-06-28T16:24:47.369+0000] {subprocess.py:93} INFO - [0m16:24:47  Concurrency: 4 threads (target='dev')
+[2026-06-28T16:24:47.369+0000] {subprocess.py:93} INFO - [0m16:24:47
+[2026-06-28T16:24:47.463+0000] {subprocess.py:93} INFO - [0m16:24:47  [[33mWARNING[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.
+[2026-06-28T16:24:47.463+0000] {subprocess.py:93} INFO - You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.
+[2026-06-28T16:24:47.464+0000] {subprocess.py:93} INFO - Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[2026-06-28T16:24:47.800+0000] {subprocess.py:93} INFO - [0m16:24:47  1 of 1 START sql table model default_silver.stg_vending_events ................. [RUN]
+[2026-06-28T16:24:47.884+0000] {subprocess.py:93} INFO - [0m16:24:47  1 of 1 ERROR creating sql table model default_silver.stg_vending_events ........ [[31mERROR[0m in 0.08s]
+[2026-06-28T16:24:47.889+0000] {subprocess.py:93} INFO - [0m16:24:47
+[2026-06-28T16:24:47.890+0000] {subprocess.py:93} INFO - [0m16:24:47  Finished running 1 table model in 0 hours 0 minutes and 0.52 seconds (0.52s).
+[2026-06-28T16:24:47.910+0000] {subprocess.py:93} INFO - [0m16:24:47
+[2026-06-28T16:24:47.910+0000] {subprocess.py:93} INFO - [0m16:24:47  [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[2026-06-28T16:24:47.911+0000] {subprocess.py:93} INFO - [0m16:24:47
+[2026-06-28T16:24:47.911+0000] {subprocess.py:93} INFO - [0m16:24:47  [31mFailure in model stg_vending_events (models/silver/stg_vending_events.sql)[0m
+[2026-06-28T16:24:47.911+0000] {subprocess.py:93} INFO - [0m16:24:47    Database Error in model stg_vending_events (models/silver/stg_vending_events.sql)
+[2026-06-28T16:24:47.911+0000] {subprocess.py:93} INFO -   TrinoUserError(type=USER_ERROR, name=SCHEMA_NOT_FOUND, message="line 28:6: Schema 'bronze' does not exist", query_id=20260628_162447_00014_utrve)
+[2026-06-28T16:24:47.912+0000] {subprocess.py:93} INFO -   compiled code at target/run/iceberg_layers/models/silver/stg_vending_events.sql
+[2026-06-28T16:24:47.912+0000] {subprocess.py:93} INFO - [0m16:24:47
+[2026-06-28T16:24:47.912+0000] {subprocess.py:93} INFO - [0m16:24:47    compiled code at target/compiled/iceberg_layers/models/silver/stg_vending_events.sql
+[2026-06-28T16:24:47.912+0000] {subprocess.py:93} INFO - [0m16:24:47
+[2026-06-28T16:24:47.912+0000] {subprocess.py:93} INFO - [0m16:24:47  Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[2026-06-28T16:24:49.014+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-06-28T16:24:49.015+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-28T16:24:49.029+0000] {taskinstance.py:2890} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-28T16:24:49.032+0000] {taskinstance.py:1205} INFO - Marking task as FAILED. dag_id=dbt_layers_building, task_id=build_silver, execution_date=20260628T162444, start_date=20260628T162445, end_date=20260628T162449
+[2026-06-28T16:24:49.075+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 65 for task build_silver (Bash command failed. The command returned a non-zero exit code 1.; 1453)
+[2026-06-28T16:24:49.094+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-06-28T16:24:49.118+0000] {taskinstance.py:3482} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-28T16:24:49.120+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,110 @@
+[2026-06-27T17:47:48.510+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-27T17:47:48.536+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: generate_vending_messages.generate_kafka_messages manual__2026-06-27T17:43:59.910380+00:00 [queued]>
+[2026-06-27T17:47:48.543+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: generate_vending_messages.generate_kafka_messages manual__2026-06-27T17:43:59.910380+00:00 [queued]>
+[2026-06-27T17:47:48.544+0000] {taskinstance.py:2303} INFO - Starting attempt 2 of 1
+[2026-06-27T17:47:48.558+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): generate_kafka_messages> on 2026-06-27 17:43:59.910380+00:00
+[2026-06-27T17:47:48.566+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'generate_vending_messages', 'generate_kafka_messages', 'manual__2026-06-27T17:43:59.910380+00:00', '--job-id', '46', '--raw', '--subdir', 'DAGS_FOLDER/data_generator.py', '--cfg-path', '/tmp/tmp6xvsmkc4']
+[2026-06-27T17:47:48.568+0000] {standard_task_runner.py:91} INFO - Job 46: Subtask generate_kafka_messages
+[2026-06-27T17:47:48.569+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=182) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-27T17:47:48.570+0000] {standard_task_runner.py:63} INFO - Started process 185 to run task
+[2026-06-27T17:47:48.606+0000] {task_command.py:426} INFO - Running <TaskInstance: generate_vending_messages.generate_kafka_messages manual__2026-06-27T17:43:59.910380+00:00 [running]> on host 7689a3af48f0
+[2026-06-27T17:47:48.670+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='generate_vending_messages' AIRFLOW_CTX_TASK_ID='generate_kafka_messages' AIRFLOW_CTX_EXECUTION_DATE='2026-06-27T17:43:59.910380+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-27T17:43:59.910380+00:00'
+[2026-06-27T17:47:48.671+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-27T17:47:48.681+0000] {conn.py:396} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.29.0.7', 9092)]>: connecting to kafka:9092 [('172.29.0.7', 9092) IPv4]
+[2026-06-27T17:47:48.684+0000] {conn.py:618} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.29.0.7', 9092)]>: Broker version identified as 2.6
+[2026-06-27T17:47:48.684+0000] {conn.py:457} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.29.0.7', 9092)]>: Connection complete.
+[2026-06-27T17:47:48.685+0000] {logging_mixin.py:188} INFO - Start producing. Producer:kafka:9092, Topic: vending_messages
+[2026-06-27T17:47:48.787+0000] {conn.py:396} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.29.0.7', 9092)]>: connecting to kafka:9092 [('172.29.0.7', 9092) IPv4]
+[2026-06-27T17:47:48.788+0000] {conn.py:457} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.29.0.7', 9092)]>: Connection complete.
+[2026-06-27T17:47:48.788+0000] {conn.py:945} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.29.0.7', 9092)]>: Closing connection. 
+[2026-06-27T17:47:48.793+0000] {cluster.py:316} ERROR - Topic vending_messages not found in cluster metadata
+[2026-06-27T17:47:48.897+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000052
+[2026-06-27T17:47:48.913+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000052, topic=vending_messages, partition=0, offset=1
+[2026-06-27T17:47:50.915+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000005
+[2026-06-27T17:47:50.921+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000005, topic=vending_messages, partition=0, offset=3
+[2026-06-27T17:47:51.922+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000009
+[2026-06-27T17:47:51.925+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000009, topic=vending_messages, partition=0, offset=5
+[2026-06-27T17:47:54.926+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000017
+[2026-06-27T17:47:54.931+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000017, topic=vending_messages, partition=0, offset=7
+[2026-06-27T17:47:57.932+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000070
+[2026-06-27T17:47:57.936+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000070, topic=vending_messages, partition=0, offset=9
+[2026-06-27T17:48:00.937+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000087
+[2026-06-27T17:48:00.946+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000087, topic=vending_messages, partition=0, offset=11
+[2026-06-27T17:48:03.948+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000055
+[2026-06-27T17:48:03.955+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000055, topic=vending_messages, partition=0, offset=13
+[2026-06-27T17:48:06.956+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000077
+[2026-06-27T17:48:06.963+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000077, topic=vending_messages, partition=0, offset=15
+[2026-06-27T17:48:07.966+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000097
+[2026-06-27T17:48:07.972+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000097, topic=vending_messages, partition=0, offset=17
+[2026-06-27T17:48:10.973+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000095
+[2026-06-27T17:48:10.977+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000095, topic=vending_messages, partition=0, offset=19
+[2026-06-27T17:48:13.978+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000088
+[2026-06-27T17:48:13.981+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000088, topic=vending_messages, partition=0, offset=21
+[2026-06-27T17:48:15.982+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000049
+[2026-06-27T17:48:15.986+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000049, topic=vending_messages, partition=0, offset=23
+[2026-06-27T17:48:18.987+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000066
+[2026-06-27T17:48:18.990+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000066, topic=vending_messages, partition=0, offset=25
+[2026-06-27T17:48:21.991+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000066
+[2026-06-27T17:48:21.994+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000066, topic=vending_messages, partition=0, offset=27
+[2026-06-27T17:48:23.995+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000006
+[2026-06-27T17:48:24.001+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000006, topic=vending_messages, partition=0, offset=29
+[2026-06-27T17:48:25.002+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000095
+[2026-06-27T17:48:25.007+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000095, topic=vending_messages, partition=0, offset=31
+[2026-06-27T17:48:28.008+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000056
+[2026-06-27T17:48:28.014+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000056, topic=vending_messages, partition=0, offset=33
+[2026-06-27T17:48:30.016+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000081
+[2026-06-27T17:48:30.020+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000081, topic=vending_messages, partition=0, offset=35
+[2026-06-27T17:48:32.022+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000078
+[2026-06-27T17:48:32.024+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000078, topic=vending_messages, partition=0, offset=37
+[2026-06-27T17:48:33.025+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000073
+[2026-06-27T17:48:33.030+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000073, topic=vending_messages, partition=0, offset=39
+[2026-06-27T17:48:35.031+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000037
+[2026-06-27T17:48:35.034+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000037, topic=vending_messages, partition=0, offset=41
+[2026-06-28T11:14:13.572+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000026
+[2026-06-28T11:14:13.572+0000] {client_async.py:1148} INFO - Closing idle connection 1, last active 62738538 ms ago
+[2026-06-28T11:14:13.573+0000] {conn.py:945} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.29.0.7', 9092)]>: Closing connection. 
+[2026-06-28T11:14:13.574+0000] {conn.py:396} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.29.0.7', 9092)]>: connecting to kafka:9092 [('172.29.0.7', 9092) IPv4]
+[2026-06-28T11:14:13.574+0000] {conn.py:457} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.29.0.7', 9092)]>: Connection complete.
+[2026-06-28T11:14:13.578+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000026, topic=vending_messages, partition=0, offset=43
+[2026-06-28T11:14:15.579+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000024
+[2026-06-28T11:14:15.580+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000024, topic=vending_messages, partition=0, offset=45
+[2026-06-28T11:14:17.581+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000016
+[2026-06-28T11:14:17.590+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000016, topic=vending_messages, partition=0, offset=47
+[2026-06-28T11:14:20.592+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000093
+[2026-06-28T11:14:20.594+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000093, topic=vending_messages, partition=0, offset=49
+[2026-06-28T11:14:22.595+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000048
+[2026-06-28T11:14:22.599+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000048, topic=vending_messages, partition=0, offset=51
+[2026-06-28T11:14:25.599+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000070
+[2026-06-28T11:14:25.602+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000070, topic=vending_messages, partition=0, offset=53
+[2026-06-28T11:14:27.603+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000071
+[2026-06-28T11:14:27.609+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000071, topic=vending_messages, partition=0, offset=55
+[2026-06-28T11:14:30.610+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000059
+[2026-06-28T11:14:30.613+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000059, topic=vending_messages, partition=0, offset=57
+[2026-06-28T11:14:32.614+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000074
+[2026-06-28T11:14:32.621+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000074, topic=vending_messages, partition=0, offset=59
+[2026-06-28T11:14:35.623+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000095
+[2026-06-28T11:14:35.629+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000095, topic=vending_messages, partition=0, offset=61
+[2026-06-28T11:14:36.631+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000093
+[2026-06-28T11:14:36.637+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000093, topic=vending_messages, partition=0, offset=63
+[2026-06-28T11:14:37.639+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000059
+[2026-06-28T11:14:37.646+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000059, topic=vending_messages, partition=0, offset=65
+[2026-06-28T11:14:38.647+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000004
+[2026-06-28T11:14:38.654+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000004, topic=vending_messages, partition=0, offset=67
+[2026-06-28T11:14:40.656+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000032
+[2026-06-28T11:14:40.663+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000032, topic=vending_messages, partition=0, offset=69
+[2026-06-28T11:14:42.665+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000001
+[2026-06-28T11:14:42.672+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000001, topic=vending_messages, partition=0, offset=71
+[2026-06-28T11:14:45.673+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000050
+[2026-06-28T11:14:45.679+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000050, topic=vending_messages, partition=0, offset=73
+[2026-06-28T11:14:47.681+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000050
+[2026-06-28T11:14:47.686+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000050, topic=vending_messages, partition=0, offset=75
+[2026-06-28T11:14:50.257+0000] {local_task_job_runner.py:310} WARNING - State of this instance has been externally set to failed. Terminating instance.
+[2026-06-28T11:14:50.258+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-06-28T11:14:50.261+0000] {process_utils.py:132} INFO - Sending 15 to group 185. PIDs of all processes in the group: [185]
+[2026-06-28T11:14:50.261+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 185
+[2026-06-28T11:14:50.262+0000] {taskinstance.py:2607} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-06-28T11:14:50.262+0000] {kafka.py:629} INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 9223372036.0 secs timeout.
+[2026-06-28T11:14:50.263+0000] {conn.py:945} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.29.0.7', 9092)]>: Closing connection. 
+[2026-06-28T11:14:50.264+0000] {logging_mixin.py:188} INFO - Producer stopped
+[2026-06-28T11:14:50.264+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-28T11:14:50.313+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=185, status='terminated', exitcode=0, started='17:47:47') (185) terminated with exit code 0

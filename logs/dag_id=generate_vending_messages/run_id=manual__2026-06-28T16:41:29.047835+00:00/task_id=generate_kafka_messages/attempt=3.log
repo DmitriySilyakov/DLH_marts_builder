@@ -1,0 +1,396 @@
+[2026-06-28T17:44:36.352+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-28T17:44:36.377+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: generate_vending_messages.generate_kafka_messages manual__2026-06-28T16:41:29.047835+00:00 [queued]>
+[2026-06-28T17:44:36.383+0000] {taskinstance.py:2073} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: generate_vending_messages.generate_kafka_messages manual__2026-06-28T16:41:29.047835+00:00 [queued]>
+[2026-06-28T17:44:36.384+0000] {taskinstance.py:2303} INFO - Starting attempt 3 of 1
+[2026-06-28T17:44:36.393+0000] {taskinstance.py:2327} INFO - Executing <Task(PythonOperator): generate_kafka_messages> on 2026-06-28 16:41:29.047835+00:00
+[2026-06-28T17:44:36.399+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'generate_vending_messages', 'generate_kafka_messages', 'manual__2026-06-28T16:41:29.047835+00:00', '--job-id', '106', '--raw', '--subdir', 'DAGS_FOLDER/data_generator.py', '--cfg-path', '/tmp/tmpl2l6bb0u']
+[2026-06-28T17:44:36.401+0000] {standard_task_runner.py:91} INFO - Job 106: Subtask generate_kafka_messages
+[2026-06-28T17:44:36.401+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=190) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-06-28T17:44:36.402+0000] {standard_task_runner.py:63} INFO - Started process 192 to run task
+[2026-06-28T17:44:36.444+0000] {task_command.py:426} INFO - Running <TaskInstance: generate_vending_messages.generate_kafka_messages manual__2026-06-28T16:41:29.047835+00:00 [running]> on host bce5252ca7b6
+[2026-06-28T17:44:36.527+0000] {taskinstance.py:2644} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='generate_vending_messages' AIRFLOW_CTX_TASK_ID='generate_kafka_messages' AIRFLOW_CTX_EXECUTION_DATE='2026-06-28T16:41:29.047835+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-28T16:41:29.047835+00:00'
+[2026-06-28T17:44:36.528+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-28T17:44:36.546+0000] {conn.py:396} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.29.0.8', 9092)]>: connecting to kafka:9092 [('172.29.0.8', 9092) IPv4]
+[2026-06-28T17:44:36.550+0000] {conn.py:618} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.29.0.8', 9092)]>: Broker version identified as 2.6
+[2026-06-28T17:44:36.550+0000] {conn.py:457} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.29.0.8', 9092)]>: Connection complete.
+[2026-06-28T17:44:36.552+0000] {logging_mixin.py:188} INFO - Start producing. Producer:kafka:9092, Topic: vending_messages
+[2026-06-28T17:44:36.655+0000] {conn.py:396} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.29.0.8', 9092)]>: connecting to kafka:9092 [('172.29.0.8', 9092) IPv4]
+[2026-06-28T17:44:36.655+0000] {conn.py:457} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.29.0.8', 9092)]>: Connection complete.
+[2026-06-28T17:44:36.656+0000] {conn.py:945} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.29.0.8', 9092)]>: Closing connection. 
+[2026-06-28T17:44:36.662+0000] {cluster.py:316} ERROR - Topic vending_messages not found in cluster metadata
+[2026-06-28T17:44:36.767+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000033
+[2026-06-28T17:44:36.783+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000033, topic=vending_messages, partition=0, offset=1
+[2026-06-28T17:44:39.784+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000079
+[2026-06-28T17:44:39.790+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000079, topic=vending_messages, partition=0, offset=3
+[2026-06-28T17:44:42.791+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000026
+[2026-06-28T17:44:42.795+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000026, topic=vending_messages, partition=0, offset=5
+[2026-06-28T17:44:43.796+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000069
+[2026-06-28T17:44:43.803+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000069, topic=vending_messages, partition=0, offset=7
+[2026-06-28T17:44:46.805+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000004
+[2026-06-28T17:44:46.808+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000004, topic=vending_messages, partition=0, offset=9
+[2026-06-28T17:44:49.810+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000073
+[2026-06-28T17:44:49.817+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000073, topic=vending_messages, partition=0, offset=11
+[2026-06-28T17:44:50.818+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000053
+[2026-06-28T17:44:50.821+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000053, topic=vending_messages, partition=0, offset=13
+[2026-06-28T17:44:53.823+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000062
+[2026-06-28T17:44:53.830+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000062, topic=vending_messages, partition=0, offset=15
+[2026-06-28T17:44:54.831+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000077
+[2026-06-28T17:44:54.833+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000077, topic=vending_messages, partition=0, offset=17
+[2026-06-28T17:44:56.834+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000071
+[2026-06-28T17:44:56.841+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000071, topic=vending_messages, partition=0, offset=19
+[2026-06-28T17:44:58.843+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-000000101
+[2026-06-28T17:44:58.849+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-000000101, topic=vending_messages, partition=0, offset=21
+[2026-06-28T17:45:00.850+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000014
+[2026-06-28T17:45:00.857+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000014, topic=vending_messages, partition=0, offset=23
+[2026-06-28T17:45:01.859+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-000000102
+[2026-06-28T17:45:01.867+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-000000102, topic=vending_messages, partition=0, offset=25
+[2026-06-28T17:45:04.869+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000031
+[2026-06-28T17:45:04.876+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000031, topic=vending_messages, partition=0, offset=27
+[2026-06-28T17:45:05.877+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000096
+[2026-06-28T17:45:05.882+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000096, topic=vending_messages, partition=0, offset=29
+[2026-06-28T17:45:06.883+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000080
+[2026-06-28T17:45:06.888+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000080, topic=vending_messages, partition=0, offset=31
+[2026-06-28T17:45:08.889+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000065
+[2026-06-28T17:45:08.897+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000065, topic=vending_messages, partition=0, offset=33
+[2026-06-28T17:45:09.898+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000025
+[2026-06-28T17:45:09.904+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000025, topic=vending_messages, partition=0, offset=35
+[2026-06-28T17:45:11.906+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000005
+[2026-06-28T17:45:11.910+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000005, topic=vending_messages, partition=0, offset=37
+[2026-06-28T17:45:13.911+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000067
+[2026-06-28T17:45:13.918+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000067, topic=vending_messages, partition=0, offset=39
+[2026-06-28T17:45:15.921+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000096
+[2026-06-28T17:45:15.925+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000096, topic=vending_messages, partition=0, offset=41
+[2026-06-28T17:45:17.926+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000025
+[2026-06-28T17:45:17.934+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000025, topic=vending_messages, partition=0, offset=43
+[2026-06-28T17:45:19.935+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000096
+[2026-06-28T17:45:19.938+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000096, topic=vending_messages, partition=0, offset=45
+[2026-06-28T17:45:22.939+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000043
+[2026-06-28T17:45:22.946+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000043, topic=vending_messages, partition=0, offset=47
+[2026-06-28T17:45:24.947+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000032
+[2026-06-28T17:45:24.949+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000032, topic=vending_messages, partition=0, offset=49
+[2026-06-28T17:45:27.950+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000044
+[2026-06-28T17:45:27.957+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000044, topic=vending_messages, partition=0, offset=51
+[2026-06-28T17:45:28.958+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000030
+[2026-06-28T17:45:28.965+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000030, topic=vending_messages, partition=0, offset=53
+[2026-06-28T17:45:31.967+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000074
+[2026-06-28T17:45:31.971+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000074, topic=vending_messages, partition=0, offset=55
+[2026-06-28T17:45:34.973+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000094
+[2026-06-28T17:45:34.976+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000094, topic=vending_messages, partition=0, offset=57
+[2026-06-28T17:45:37.977+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000059
+[2026-06-28T17:45:37.984+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000059, topic=vending_messages, partition=0, offset=59
+[2026-06-28T17:45:38.985+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000036
+[2026-06-28T17:45:38.988+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000036, topic=vending_messages, partition=0, offset=61
+[2026-06-28T17:45:41.988+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000003
+[2026-06-28T17:45:41.993+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000003, topic=vending_messages, partition=0, offset=63
+[2026-06-28T17:45:42.994+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000010
+[2026-06-28T17:45:42.999+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000010, topic=vending_messages, partition=0, offset=65
+[2026-06-28T17:45:45.000+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000005
+[2026-06-28T17:45:45.007+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000005, topic=vending_messages, partition=0, offset=67
+[2026-06-28T17:45:46.009+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000055
+[2026-06-28T17:45:46.014+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000055, topic=vending_messages, partition=0, offset=69
+[2026-06-28T17:45:48.015+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000002
+[2026-06-28T17:45:48.017+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000002, topic=vending_messages, partition=0, offset=71
+[2026-06-28T17:45:51.018+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000073
+[2026-06-28T17:45:51.020+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000073, topic=vending_messages, partition=0, offset=73
+[2026-06-28T17:45:52.021+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000077
+[2026-06-28T17:45:52.024+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000077, topic=vending_messages, partition=0, offset=75
+[2026-06-28T17:45:55.025+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-00000029
+[2026-06-28T17:45:55.027+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-00000029, topic=vending_messages, partition=0, offset=77
+[2026-06-28T17:45:57.028+0000] {logging_mixin.py:188} INFO - Sent message with id VA-N-0000005
+[2026-06-28T17:45:57.031+0000] {logging_mixin.py:188} INFO - Sent id=VA-N-0000005, topic=vending_messages, partition=0, offset=79
+[2026-06-28T17:45:57.686+0000] {local_task_job_runner.py:124} ERROR - Received SIGTERM. Terminating subprocesses
+[2026-06-28T17:45:57.695+0000] {process_utils.py:132} INFO - Sending 15 to group 192. PIDs of all processes in the group: [192]
+[2026-06-28T17:45:57.695+0000] {process_utils.py:87} INFO - Sending the signal 15 to group 192
+[2026-06-28T17:45:57.696+0000] {taskinstance.py:2607} ERROR - Received SIGTERM. Terminating subprocesses.
+[2026-06-28T17:45:57.696+0000] {kafka.py:629} INFO - <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 9223372036.0 secs timeout.
+[2026-06-28T17:45:57.697+0000] {conn.py:945} INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.29.0.8', 9092)]>: Closing connection. 
+[2026-06-28T17:45:57.698+0000] {logging_mixin.py:188} INFO - Producer stopped
+[2026-06-28T17:45:57.699+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-28T17:45:58.750+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 106 for task generate_kafka_messages ((psycopg2.OperationalError) could not translate host name "postgres-airflow" to address: Temporary failure in name resolution
+
+(Background on this error at: https://sqlalche.me/e/14/e3q8); 192)
+[2026-06-28T17:45:58.806+0000] {process_utils.py:80} INFO - Process psutil.Process(pid=192, status='terminated', exitcode=1, started='17:44:36') (192) terminated with exit code 1
+[2026-06-28T17:45:58.806+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 143
+[2026-06-28T17:45:58.809+0000] {taskinstance.py:3488} INFO - Skipping mini scheduling run due to exception: None
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3371, in _wrap_pool_connect
+    return fn()
+           ^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 327, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 894, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 493, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/impl.py", line 256, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 273, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 388, in __init__
+    self.__connect()
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 690, in __connect
+    with util.safe_reraise():
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 686, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/create.py", line 574, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 598, in connect
+    return self.dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: could not translate host name "postgres-***" to address: Temporary failure in name resolution
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3442, in _schedule_downstream_tasks
+    ).one()
+      ^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2870, in one
+    return self._iter().one()
+           ^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/query.py", line 2916, in _iter
+    result = self.session.execute(
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1716, in execute
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1555, in _connection_for_bind
+    return self._transaction._connection_for_bind(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 750, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/future/engine.py", line 412, in connect
+    return super(Engine, self).connect()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3325, in connect
+    return self._connection_cls(self, close_with_result=close_with_result)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 96, in __init__
+    else engine.raw_connection()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3404, in raw_connection
+    return self._wrap_pool_connect(self.pool.connect, _connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3374, in _wrap_pool_connect
+    Connection._handle_dbapi_exception_noconnection(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2208, in _handle_dbapi_exception_noconnection
+    util.raise_(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3371, in _wrap_pool_connect
+    return fn()
+           ^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 327, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 894, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 493, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/impl.py", line 256, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 273, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 388, in __init__
+    self.__connect()
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 690, in __connect
+    with util.safe_reraise():
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 686, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/create.py", line 574, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 598, in connect
+    return self.dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) could not translate host name "postgres-***" to address: Temporary failure in name resolution
+
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+[2026-06-28T17:45:59.901+0000] {job.py:218} ERROR - Job heartbeat got an exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3371, in _wrap_pool_connect
+    return fn()
+           ^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 327, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 894, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 493, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/impl.py", line 256, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 273, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 388, in __init__
+    self.__connect()
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 690, in __connect
+    with util.safe_reraise():
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 686, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/create.py", line 574, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 598, in connect
+    return self.dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: could not translate host name "postgres-***" to address: Temporary failure in name resolution
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/job.py", line 192, in heartbeat
+    self._merge_from(Job._fetch_from_db(self, session))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/api_internal/internal_api_call.py", line 115, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 76, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/retries.py", line 89, in wrapped_function
+    for attempt in run_with_db_retries(max_retries=retries, logger=logger, **retry_kwargs):
+  File "/home/airflow/.local/lib/python3.12/site-packages/tenacity/__init__.py", line 347, in __iter__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/tenacity/__init__.py", line 325, in iter
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/tenacity/__init__.py", line 158, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/retries.py", line 98, in wrapped_function
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/jobs/job.py", line 316, in _fetch_from_db
+    session.merge(job)
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3056, in merge
+    return self._merge(
+           ^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 3136, in _merge
+    merged = self.get(
+             ^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2853, in get
+    return self._get_impl(
+           ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2975, in _get_impl
+    return db_load_fn(
+           ^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/loading.py", line 530, in load_on_pk_identity
+    session.execute(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1716, in execute
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1555, in _connection_for_bind
+    return self._transaction._connection_for_bind(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 750, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/future/engine.py", line 412, in connect
+    return super(Engine, self).connect()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3325, in connect
+    return self._connection_cls(self, close_with_result=close_with_result)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 96, in __init__
+    else engine.raw_connection()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3404, in raw_connection
+    return self._wrap_pool_connect(self.pool.connect, _connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3374, in _wrap_pool_connect
+    Connection._handle_dbapi_exception_noconnection(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2208, in _handle_dbapi_exception_noconnection
+    util.raise_(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 3371, in _wrap_pool_connect
+    return fn()
+           ^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 327, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 894, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 493, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/impl.py", line 256, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 273, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 388, in __init__
+    self.__connect()
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 690, in __connect
+    with util.safe_reraise():
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/pool/base.py", line 686, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/create.py", line 574, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 598, in connect
+    return self.dbapi.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) could not translate host name "postgres-***" to address: Temporary failure in name resolution
+
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+[2026-06-28T17:45:59.909+0000] {job.py:221} ERROR - Job heartbeat failed with error. Scheduler may go into unhealthy state
+[2026-06-28T17:45:59.910+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

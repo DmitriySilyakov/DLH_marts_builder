@@ -1,0 +1,378 @@
+[2026-06-27T15:37:15.521+0000] {processor.py:161} INFO - Started process (PID=166) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:37:15.522+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:37:15.524+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:37:15.523+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:37:15.597+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:37:15.795+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:37:15.795+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:37:15.804+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:37:15.803+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:37:15.818+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.302 seconds
+[2026-06-27T15:37:45.953+0000] {processor.py:161} INFO - Started process (PID=962) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:37:45.954+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:37:45.956+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:37:45.956+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:37:46.008+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:37:46.023+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:37:46.023+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:37:46.031+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:37:46.031+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:37:46.042+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.096 seconds
+[2026-06-27T15:38:16.198+0000] {processor.py:161} INFO - Started process (PID=1555) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:38:16.200+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:38:16.203+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:38:16.202+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:38:16.262+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:38:16.279+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:38:16.279+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:38:16.287+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:38:16.287+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:38:16.299+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.109 seconds
+[2026-06-27T15:38:46.444+0000] {processor.py:161} INFO - Started process (PID=2186) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:38:46.444+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:38:46.445+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:38:46.445+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:38:46.499+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:38:46.518+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:38:46.518+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:38:46.528+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:38:46.528+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:38:46.542+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.101 seconds
+[2026-06-27T15:39:16.685+0000] {processor.py:161} INFO - Started process (PID=2936) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:39:16.686+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:39:16.688+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:39:16.687+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:39:16.744+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:39:16.773+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:39:16.772+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:39:16.781+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:39:16.781+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:39:16.795+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.117 seconds
+[2026-06-27T15:39:46.973+0000] {processor.py:161} INFO - Started process (PID=3524) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:39:46.974+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:39:46.976+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:39:46.975+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:39:47.023+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:39:47.040+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:39:47.040+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:39:47.049+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:39:47.049+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:39:47.065+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.099 seconds
+[2026-06-27T15:40:17.238+0000] {processor.py:161} INFO - Started process (PID=4463) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:40:17.240+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:40:17.241+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:40:17.241+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:40:17.289+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:40:17.311+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:40:17.311+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:40:17.321+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:40:17.321+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:40:17.337+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.106 seconds
+[2026-06-27T15:40:47.491+0000] {processor.py:161} INFO - Started process (PID=4993) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:40:47.529+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:40:47.533+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:40:47.532+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:40:47.590+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:40:47.607+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:40:47.607+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:40:47.615+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:40:47.615+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:40:47.629+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.144 seconds
+[2026-06-27T15:41:17.803+0000] {processor.py:161} INFO - Started process (PID=5003) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:41:17.804+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:41:17.806+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:41:17.806+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:41:17.859+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:41:17.882+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:41:17.882+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:41:17.891+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:41:17.891+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:41:17.905+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.112 seconds
+[2026-06-27T15:41:48.064+0000] {processor.py:161} INFO - Started process (PID=5013) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:41:48.070+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:41:48.072+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:41:48.072+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:41:48.136+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:41:48.162+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:41:48.162+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:41:48.170+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:41:48.170+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:41:48.185+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.126 seconds
+[2026-06-27T15:42:18.374+0000] {processor.py:161} INFO - Started process (PID=5023) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:42:18.413+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:42:18.415+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:42:18.414+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:42:18.470+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:42:18.496+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:42:18.495+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:42:18.505+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:42:18.505+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:42:18.519+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.152 seconds
+[2026-06-27T15:42:48.692+0000] {processor.py:161} INFO - Started process (PID=5033) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:42:48.695+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:42:48.697+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:42:48.697+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:42:48.747+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:42:48.765+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:42:48.765+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:42:48.772+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:42:48.772+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:42:48.787+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.104 seconds
+[2026-06-27T15:43:18.951+0000] {processor.py:161} INFO - Started process (PID=5237) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:43:18.989+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:43:18.992+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:43:18.992+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:43:19.046+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:43:19.066+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:43:19.066+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:43:19.073+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:43:19.073+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:43:19.085+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.141 seconds
+[2026-06-27T15:43:49.251+0000] {processor.py:161} INFO - Started process (PID=5247) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:43:49.253+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:43:49.255+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:43:49.255+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:43:49.322+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:43:49.338+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:43:49.338+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:43:49.346+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:43:49.346+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:43:49.358+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.114 seconds
+[2026-06-27T15:44:19.530+0000] {processor.py:161} INFO - Started process (PID=5257) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:44:19.568+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:44:19.571+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:44:19.571+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:44:19.626+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:44:19.644+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:44:19.644+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:44:19.652+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:44:19.652+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:44:19.664+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.138 seconds
+[2026-06-27T15:44:49.821+0000] {processor.py:161} INFO - Started process (PID=5267) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:44:49.823+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:44:49.824+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:44:49.824+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:44:49.880+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:44:49.900+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:44:49.900+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:44:49.908+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:44:49.908+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:44:49.920+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.108 seconds
+[2026-06-27T15:45:20.085+0000] {processor.py:161} INFO - Started process (PID=5473) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:45:20.087+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:45:20.089+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:45:20.088+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:45:20.152+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:45:20.170+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:45:20.170+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:45:20.178+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:45:20.178+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:45:20.192+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.118 seconds
+[2026-06-27T15:45:50.349+0000] {processor.py:161} INFO - Started process (PID=5483) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:45:50.352+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:45:50.353+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:45:50.353+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:45:50.400+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:45:50.416+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:45:50.415+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:45:50.423+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:45:50.423+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:45:50.436+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.094 seconds
+[2026-06-27T15:46:20.604+0000] {processor.py:161} INFO - Started process (PID=5688) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:46:20.605+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:46:20.607+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:46:20.606+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:46:20.663+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:46:20.684+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:46:20.684+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:46:20.697+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:46:20.697+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:46:20.715+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.119 seconds
+[2026-06-27T15:46:50.868+0000] {processor.py:161} INFO - Started process (PID=5698) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:46:50.869+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:46:50.870+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:46:50.870+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:46:50.917+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:46:50.935+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:46:50.934+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:46:50.942+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:46:50.942+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:46:50.953+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.093 seconds
+[2026-06-27T15:47:21.149+0000] {processor.py:161} INFO - Started process (PID=5708) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:47:21.187+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:47:21.191+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:47:21.190+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:47:21.254+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:47:21.272+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:47:21.272+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:47:21.281+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:47:21.281+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:47:21.294+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.151 seconds
+[2026-06-27T15:47:51.466+0000] {processor.py:161} INFO - Started process (PID=5719) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:47:51.468+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:47:51.470+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:47:51.469+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:47:51.528+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:47:51.549+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:47:51.548+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:47:51.558+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:47:51.558+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:47:51.571+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.116 seconds
+[2026-06-27T15:48:21.726+0000] {processor.py:161} INFO - Started process (PID=5926) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:48:21.727+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:48:21.728+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:48:21.728+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:48:21.779+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:48:21.795+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:48:21.795+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:48:21.803+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:48:21.802+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:48:21.816+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.097 seconds
+[2026-06-27T15:48:51.982+0000] {processor.py:161} INFO - Started process (PID=5936) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:48:52.020+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:48:52.023+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:48:52.022+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:48:52.079+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:48:52.096+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:48:52.096+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:48:52.104+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:48:52.104+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:48:52.120+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.145 seconds
+[2026-06-27T15:49:22.270+0000] {processor.py:161} INFO - Started process (PID=5946) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:49:22.302+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:49:22.303+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:49:22.303+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:49:22.364+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:49:22.383+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:49:22.383+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:49:22.391+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:49:22.391+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:49:22.403+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.140 seconds
+[2026-06-27T15:49:52.584+0000] {processor.py:161} INFO - Started process (PID=6084) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:49:52.586+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:49:52.589+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:49:52.589+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:49:52.671+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:49:52.694+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:49:52.694+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:49:52.703+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:49:52.703+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:49:52.719+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.149 seconds
+[2026-06-27T15:50:22.875+0000] {processor.py:161} INFO - Started process (PID=6163) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:50:22.876+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:50:22.878+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:50:22.878+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:50:22.951+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:50:22.969+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:50:22.969+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:50:22.977+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:50:22.977+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:50:22.988+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.121 seconds
+[2026-06-27T15:50:53.159+0000] {processor.py:161} INFO - Started process (PID=6185) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:50:53.172+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:50:53.174+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:50:53.173+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:50:53.222+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:50:53.243+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:50:53.243+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:50:53.250+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:50:53.250+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:50:53.263+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.110 seconds
+[2026-06-27T15:51:41.362+0000] {processor.py:161} INFO - Started process (PID=168) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:51:41.363+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:51:41.364+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:51:41.364+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:51:41.435+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:51:41.652+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:51:41.651+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:51:41.661+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:51:41.660+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:51:41.678+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.320 seconds
+[2026-06-27T15:52:11.828+0000] {processor.py:161} INFO - Started process (PID=182) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:52:11.829+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:52:11.832+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:52:11.831+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:52:11.886+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:52:11.903+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:52:11.903+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:52:11.912+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:52:11.911+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:52:11.923+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.106 seconds
+[2026-06-27T15:52:42.064+0000] {processor.py:161} INFO - Started process (PID=961) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:52:42.088+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:52:42.090+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:52:42.090+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:52:42.157+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:52:42.178+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:52:42.178+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:52:42.187+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:52:42.187+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:52:42.205+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.148 seconds
+[2026-06-27T15:53:12.357+0000] {processor.py:161} INFO - Started process (PID=1906) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:53:12.396+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:53:12.397+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:53:12.397+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:53:12.450+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:53:12.470+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:53:12.469+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:53:12.478+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:53:12.478+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:53:12.489+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.145 seconds
+[2026-06-27T15:53:42.643+0000] {processor.py:161} INFO - Started process (PID=2634) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:53:42.644+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:53:42.645+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:53:42.645+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:53:42.692+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:53:42.708+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:53:42.708+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:53:42.716+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:53:42.716+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:53:42.727+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.092 seconds
+[2026-06-27T15:54:12.897+0000] {processor.py:161} INFO - Started process (PID=3260) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:54:12.935+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:54:12.939+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:54:12.938+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:54:13.000+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:54:13.020+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:54:13.020+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:54:13.030+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:54:13.029+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:54:13.094+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.205 seconds
+[2026-06-27T15:54:43.226+0000] {processor.py:161} INFO - Started process (PID=3997) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:54:43.229+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T15:54:43.231+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:54:43.230+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:54:43.281+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T15:54:43.297+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:54:43.296+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T15:54:43.304+0000] {logging_mixin.py:188} INFO - [2026-06-27T15:54:43.304+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T15:54:43.314+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.097 seconds
+[2026-06-27T17:22:12.167+0000] {processor.py:161} INFO - Started process (PID=168) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:22:12.168+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:22:12.170+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:22:12.170+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:22:12.259+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:22:12.461+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:22:12.461+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:22:12.467+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:22:12.467+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:22:12.481+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.320 seconds
+[2026-06-27T17:24:57.589+0000] {processor.py:161} INFO - Started process (PID=535) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:24:57.590+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:24:57.590+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:24:57.590+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:24:57.657+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:24:57.849+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:24:57.849+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:24:57.855+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:24:57.855+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:24:57.868+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.283 seconds
+[2026-06-27T17:25:28.035+0000] {processor.py:161} INFO - Started process (PID=721) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:25:28.036+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:25:28.039+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:25:28.038+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:25:28.109+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:25:28.128+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:25:28.128+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:25:28.136+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:25:28.136+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:25:28.149+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.121 seconds
+[2026-06-27T17:25:58.323+0000] {processor.py:161} INFO - Started process (PID=736) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:25:58.324+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:25:58.325+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:25:58.325+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:25:58.381+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:25:58.404+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:25:58.403+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:25:58.413+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:25:58.412+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:25:58.433+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.114 seconds
+[2026-06-27T17:26:28.588+0000] {processor.py:161} INFO - Started process (PID=751) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:26:28.588+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:26:28.589+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:26:28.589+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:26:28.637+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:26:28.661+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:26:28.661+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:26:28.670+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:26:28.670+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:26:28.683+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.099 seconds
+[2026-06-27T17:26:58.859+0000] {processor.py:161} INFO - Started process (PID=766) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:26:58.860+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:26:58.861+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:26:58.861+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:26:58.916+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:26:58.940+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:26:58.940+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:26:58.952+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:26:58.951+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:26:58.969+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.114 seconds
+[2026-06-27T17:27:29.162+0000] {processor.py:161} INFO - Started process (PID=781) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:27:29.194+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:27:29.199+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:27:29.198+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:27:29.270+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:27:29.285+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:27:29.285+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:27:29.291+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:27:29.291+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:27:29.306+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.149 seconds
+[2026-06-27T17:40:02.621+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:40:02.621+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:40:02.622+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:40:02.622+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:40:02.696+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:40:02.921+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:40:02.921+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:40:02.932+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:40:02.931+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:40:02.950+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.333 seconds
+[2026-06-27T17:40:33.114+0000] {processor.py:161} INFO - Started process (PID=186) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:40:33.115+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:40:33.117+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:40:33.117+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:40:33.186+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:40:33.209+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:40:33.209+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:40:33.218+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:40:33.218+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:40:33.232+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.127 seconds
+[2026-06-27T17:41:03.415+0000] {processor.py:161} INFO - Started process (PID=416) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:41:03.451+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:41:03.452+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:41:03.452+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:41:03.506+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:41:03.531+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:41:03.531+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:41:03.543+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:41:03.542+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:41:03.561+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.157 seconds
+[2026-06-27T17:41:33.722+0000] {processor.py:161} INFO - Started process (PID=431) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:41:33.722+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:41:33.723+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:41:33.723+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:41:33.770+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:41:33.788+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:41:33.787+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:41:33.799+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:41:33.799+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:41:33.813+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.096 seconds
+[2026-06-27T17:42:53.930+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:42:53.932+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:42:53.933+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:42:53.933+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:42:54.029+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:42:54.223+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:42:54.222+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:42:54.231+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:42:54.231+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:42:54.246+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.325 seconds
+[2026-06-27T17:43:36.531+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:43:36.533+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:43:36.535+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:43:36.534+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:43:36.612+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:43:36.839+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:43:36.838+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:43:36.845+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:43:36.845+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:43:36.861+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.339 seconds
+[2026-06-27T17:44:07.006+0000] {processor.py:161} INFO - Started process (PID=306) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:44:07.006+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:44:07.008+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:44:07.008+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:44:07.060+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:44:07.084+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:44:07.084+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:44:07.092+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:44:07.092+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:44:07.108+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.107 seconds
+[2026-06-27T17:44:37.243+0000] {processor.py:161} INFO - Started process (PID=1415) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:44:37.244+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:44:37.245+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:44:37.244+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:44:37.317+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:44:37.346+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:44:37.346+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:44:37.360+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:44:37.359+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:44:37.422+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.183 seconds
+[2026-06-27T17:45:07.613+0000] {processor.py:161} INFO - Started process (PID=2348) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:45:07.615+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:45:07.617+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:45:07.617+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:45:07.681+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:45:07.702+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:45:07.702+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:45:07.714+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:45:07.714+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:45:07.729+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.131 seconds
+[2026-06-27T17:45:37.906+0000] {processor.py:161} INFO - Started process (PID=3103) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:45:37.907+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:45:37.910+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:45:37.909+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:45:37.965+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:45:37.983+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:45:37.983+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:45:37.991+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:45:37.990+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:45:38.003+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.103 seconds
+[2026-06-27T17:47:47.281+0000] {processor.py:161} INFO - Started process (PID=169) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:47:47.282+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:47:47.284+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:47:47.284+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:47:47.346+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:47:47.537+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:47:47.536+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:47:47.543+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:47:47.542+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:47:47.558+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.285 seconds
+[2026-06-27T17:48:17.702+0000] {processor.py:161} INFO - Started process (PID=1052) to work on /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:48:17.703+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/kafka_to_minio.py for tasks to queue
+[2026-06-27T17:48:17.704+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:48:17.704+0000] {dagbag.py:540} INFO - Filling up the DagBag from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:48:17.773+0000] {processor.py:840} INFO - DAG(s) 'send_data' retrieved from /opt/airflow/dags/kafka_to_minio.py
+[2026-06-27T17:48:17.798+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:48:17.797+0000] {dag.py:3096} INFO - Sync 1 DAGs
+[2026-06-27T17:48:17.809+0000] {logging_mixin.py:188} INFO - [2026-06-27T17:48:17.809+0000] {dag.py:3954} INFO - Setting next_dagrun for send_data to None, run_after=None
+[2026-06-27T17:48:17.866+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/kafka_to_minio.py took 0.168 seconds

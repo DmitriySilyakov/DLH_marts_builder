@@ -1,0 +1,56 @@
+FROM apache/airflow:2.9.0
+
+USER root
+
+# Устанавливаем curl (если его нет), скачиваем и распаковываем OpenJDK 11
+RUN apt-get update && apt-get install -y curl && \
+    curl -L -o OpenJDK11.tar.gz https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.20.1%2B1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.20.1_1.tar.gz && \
+    mkdir -p /opt/java/openjdk11 && \
+    tar -xzf OpenJDK11.tar.gz -C /opt/java/openjdk11 --strip-components=1 && \
+    rm OpenJDK11.tar.gz
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    git \
+    gcc \
+    build-essential \
+    python3-dev \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN apt-get update && apt-get install -y docker.io
+
+# Копируем JAR файлы для Spark (поддержка MinIO и Clickhouse)
+COPY ./spark/jars/aws-java-sdk-bundle-1.12.526.jar /opt/jars/
+COPY ./spark/jars/hadoop-aws-3.3.4.jar /opt/jars/
+COPY ./spark/jars/clickhouse-jdbc-0.5.0-all.jar /opt/jars/
+COPY ./spark/jars/spark-sql-kafka-0-10_2.12-3.5.1.jar /opt/jars/
+COPY ./spark/jars/spark-token-provider-kafka-0-10_2.12-3.5.1.jar /opt/jars/
+COPY ./spark/jars/kafka-clients-3.4.1.jar /opt/jars/
+COPY ./spark/jars/scala-collection-compat_2.12-2.7.0.jar /opt/jars/
+COPY ./spark/jars/commons-pool2-2.11.1.jar /opt/jars/
+COPY ./spark/jars/iceberg-spark-runtime-3.5_2.12-1.10.0.jar /opt/jars/
+COPY ./spark/jars/iceberg-aws-bundle-1.10.0.jar /opt/jars/
+
+# Устанавливаем переменные окружения для Java и Spark
+ENV JAVA_HOME=/opt/java/openjdk11
+ENV PATH=$JAVA_HOME/bin:$PATH
+ENV PYSPARK_SUBMIT_ARGS="--jars \
+/opt/jars/aws-java-sdk-bundle-1.12.526.jar,\
+/opt/jars/hadoop-aws-3.3.4.jar,\
+/opt/jars/clickhouse-jdbc-0.5.0-all.jar,\
+/opt/jars/spark-sql-kafka-0-10_2.12-3.5.1.jar,\
+/opt/jars/spark-token-provider-kafka-0-10_2.12-3.5.1.jar,\
+/opt/jars/kafka-clients-3.4.1.jar,\
+/opt/jars/scala-collection-compat_2.12-2.7.0.jar,\
+/opt/jars/commons-pool2-2.11.1.jar,\
+/opt/jars/iceberg-spark-runtime-3.5_2.12-1.10.0.jar,\
+/opt/jars/iceberg-aws-bundle-1.10.0.jar \
+pyspark-shell"
+
+# Меняем пользователя на airflow для установки python-зависимостей
+USER airflow
+
+# Копируем и устанавливаем Python зависимости
+COPY ./spark/requirements.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt

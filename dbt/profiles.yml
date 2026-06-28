@@ -1,0 +1,12 @@
+iceberg_layers:
+  target: dev
+  outputs:
+    dev:
+      type: trino
+      method: none
+      user: admin
+      host: trino
+      port: 8080
+      database: iceberg
+      schema: default
+      threads: 4
